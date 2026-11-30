@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
     {
@@ -52,14 +52,6 @@
       "url": "https://arxiv.org/abs/2611.28968"
     },
     {
-      "id": "arxiv-b-slim-bart-sparse-linear-interactions-hte",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "B-SLIM: BART Sparse Linear Interactions Model for Heterogeneous Treatment Effects",
-      "category": "statistical-modeling",
-      "hook": "Semi-parametric Bayesian HTE model: flexible BART prognostic part plus a sparse linear treatment-interaction part, aimed at the small heterogeneity typical in medical trials.",
-      "url": "https://arxiv.org/abs/2611.33246"
-    },
-    {
       "id": "arxiv-missing-exposures-causal-inference-practical-guide",
       "company": "Academic (arXiv stat.ME)",
       "title": "Addressing Missing Exposures in Causal Inference: A Practical Guide",
@@ -74,14 +66,6 @@
       "category": "search-ranking",
       "hook": "A unified generative sequence-to-structure framework for the separately optimised query-understanding subtasks for multilingual e-commerce search.",
       "url": "https://arxiv.org/abs/2611.33653"
-    },
-    {
-      "id": "arxiv-partial-identification-imperfect-compliance-cross-world-correlation",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "Partial Identification under Imperfect Compliance via Cross-World Correlation Restriction",
-      "category": "experimentation-causal",
-      "hook": "Sharp ATE and LATE bounds in randomized experiments with noncompliance, indexed by the unidentified correlation between potential treatment statuses; restricting it can tighten Balke–Pearl bounds even with defiers, and gives a breakdown point for the Wald ratio. Four empirical applications.",
-      "url": "https://arxiv.org/abs/2611.32615"
     },
     {
       "id": "arxiv-e-process-stopping-rules-best-arm-identification",
@@ -362,6 +346,54 @@
       "category": "personalization-recsys",
       "hook": "BRAVE allocates training-time LLM reflection across users under a budget to make recommendation agents cheaper while preserving full-catalog ranking; flags the risk of under-serving sparse or niche users.",
       "url": "https://arxiv.org/abs/2611.19847"
+    },
+    {
+      "id": "arxiv-distributional-treatment-effects-partially-observed-outcomes",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "Efficient Inference for Distributional Treatment Effects with Partially Observed Outcomes",
+      "category": "experimentation-causal",
+      "hook": "Prediction-powered inference for CDF differences when an automated-judge surrogate scores every response but human ratings exist only for a subsample — aimed at model/agent evaluation with ordinal scores.",
+      "url": "https://arxiv.org/abs/2611.35570"
+    },
+    {
+      "id": "arxiv-drift-or-immaturity-cohort-maturity-correction",
+      "company": "Academic (arXiv stat.AP)",
+      "title": "Drift or Immaturity? Correcting for Maturity Matters, Learning a Young Cohort's Own Timing Rarely Helps",
+      "category": "product-analytics",
+      "hook": "Provisional labels make recent cohorts look like drift; Lepski windows and ADWIN fed such labels get worse with more data, while weighting cohorts by expected maturity removes the failure.",
+      "url": "https://arxiv.org/abs/2611.34991"
+    },
+    {
+      "id": "arxiv-bottleneck-strata-probabilities-of-causation",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "Bottleneck strata for bounds on probabilities of causation from combined experimental and observational data",
+      "category": "experimentation-causal",
+      "hook": "Learns a few covariate strata with the information bottleneck to narrow bounds on probabilities of causation (e.g. necessary-and-sufficient) when combining experimental and observational arms.",
+      "url": "https://arxiv.org/abs/2611.37116"
+    },
+    {
+      "id": "arxiv-pre-post-outcome-surrogates-semi-supervised-regression",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "The roles of pre- and post-outcome surrogates in semi-supervised linear regression",
+      "category": "statistical-modeling",
+      "hook": "Distinguishes surrogates measured before vs after the outcome and studies how each type lets unlabeled data improve semi-supervised linear regression.",
+      "url": "https://arxiv.org/abs/2611.36317"
+    },
+    {
+      "id": "arxiv-duoformer-parallel-shared-task-specific-multitask-recsys",
+      "company": "Academic/Industry (arXiv cs.IR)",
+      "title": "DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation",
+      "category": "personalization-recsys",
+      "hook": "Argues sequential shared-then-task scaling keeps early feature interactions task-agnostic; models shared and task-specific interactions in parallel for industrial multi-task recommenders.",
+      "url": "https://arxiv.org/abs/2611.35395"
+    },
+    {
+      "id": "arxiv-decision-models-as-rerankers",
+      "company": "Academic (arXiv cs.IR)",
+      "title": "Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost",
+      "category": "search-ranking",
+      "hook": "Uses yes/no or multiple-choice 'decision models' (no text generation, ~$0.01–0.10 per million input tokens) as rerankers for RAG and agents, benchmarked against commercial rerank APIs.",
+      "url": "https://arxiv.org/abs/2611.35121"
     }
   ]
 }
