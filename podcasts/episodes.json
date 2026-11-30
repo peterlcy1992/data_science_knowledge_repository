@@ -6,7 +6,7 @@
     1,
     34
   ],
-  "next_episode": 69,
+  "next_episode": 70,
   "notes": "Episode manifest for RSS.com uploads. rss_show_id holds the RSS.com podcast id for this show (discovered by title via GET /v4/podcasts on first upload, then cached here). rss_status per episode: not_uploaded -> draft -> scheduled/published. Drafts are created by automation/rss_upload.py; the OWNER publishes manually on RSS.com.",
   "episodes": [
     {
@@ -1029,6 +1029,25 @@
       "podcast_source": "full_text",
       "podcast_source_note": "NotebookLM fetched https://www.datadoghq.com/blog/how-we-built-datadog-experiments/",
       "rss_episode_id": 3361957
+    },
+    {
+      "episode": 69,
+      "season": 2,
+      "season_episode": 36,
+      "date": "2026-11-30",
+      "title": "Lei Sun \u2014 Why one discovery list can be far off when the average isn't",
+      "description": "The Benjamini\u2013Hochberg procedure is the default way to control false discoveries when you run thousands of tests at once, from gene-expression studies to metric scans. With correlated two-sided tests, its average false discovery proportion usually sits at or below the nominal level, even though recent work proved it can exceed it. A new paper by independent researcher Lei Sun explains why, and why that average is cold comfort. We walk through the exact identity at the heart of the paper: the false discovery proportion equals alpha times pi-zero times the realized inflation of the null tail at the data-chosen threshold. It means correlation can only move the error rate through the coupling between that threshold and the noise. We cover the Hermite-mode view of correlated noise, in which two-sided tests see only the even modes, led by Efron's dispersion variate. We also cover the headline scaling result for weak correlation in the dense regime: the mean false discovery proportion moves only at the order of the mean squared correlation, while a single data set's proportion fluctuates at its square root. At an RMS correlation of 0.1 that is a standard deviation of 40\u201370% of the nominal level against a mean shift of 0.7\u20132%. Then we dissect Dobriban's counterexample, where all of the excess comes from the 6.4% of factor values that push nulls outward while pulling signals inward. Finally, a plug-in estimate built on the cashr noise fit tracks the true false discovery proportion with correlation 0.962 on 1,000 data sets built from real GTEx noise, and estimates that 54% of one leukemia study's 1,579 discoveries are false. The paper is explicit that none of this establishes FDR control in general. Source article: \"Why the Benjamini\u2013Hochberg procedure tolerates correlated noise, and when it does not\" \u2014 Sun (arXiv stat.ME), https://arxiv.org/abs/2611.35461 (published 2026-11).",
+      "audio": "podcasts/2026-11-30-arxiv-benjamini-hochberg-correlated-noise.m4a",
+      "cover": "podcasts/2026-11-30-arxiv-benjamini-hochberg-correlated-noise.cover.png",
+      "rss_status": "draft",
+      "cover_company": "Lei Sun",
+      "cover_title": "BH under correlation",
+      "cover_overline": "Statistical Modeling",
+      "cover_subtitle": "Calibrated on average, noisy per data set",
+      "cover_motif": "signal",
+      "podcast_source": "full_text",
+      "podcast_source_note": "uploaded https://arxiv.org/pdf/2611.35461",
+      "rss_episode_id": 3369926
     }
   ]
 }
