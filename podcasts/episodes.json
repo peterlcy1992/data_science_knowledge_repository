@@ -6,7 +6,7 @@
     1,
     34
   ],
-  "next_episode": 70,
+  "next_episode": 71,
   "notes": "Episode manifest for RSS.com uploads. rss_show_id holds the RSS.com podcast id for this show (discovered by title via GET /v4/podcasts on first upload, then cached here). rss_status per episode: not_uploaded -> draft -> scheduled/published. Drafts are created by automation/rss_upload.py; the OWNER publishes manually on RSS.com.",
   "episodes": [
     {
@@ -1048,6 +1048,25 @@
       "podcast_source": "full_text",
       "podcast_source_note": "uploaded https://arxiv.org/pdf/2611.35461",
       "rss_episode_id": 3369926
+    },
+    {
+      "episode": 70,
+      "season": 2,
+      "season_episode": 37,
+      "date": "2026-12-01",
+      "title": "Huawei \u2014 When \"unbiased\" interleaving isn't",
+      "description": "Interleaving, where two rankers' results are merged into one list and each click is credited to the ranker that contributed the item, is how search and recommendation teams compare rankers with a fraction of an A/B test's traffic. The best-known unbiased variant, Amazon's debiased balanced interleaving, is proved unbiased only if users click viewed items at random. Researchers at Huawei's Ireland and Nanjing labs show what happens under trust bias, where users click higher-ranked items more even when they are no more relevant: when one ranker controls slots the other can never reach, the method's false-positive rate grows as more traffic comes in. We walk through their fix, Trust-Aware Balanced Interleaving, which weights each ranker's click opportunities by a position-dependent trust factor, is provably unbiased for any trust curve, and reduces to Amazon's method when trust is flat. We cover why a naive extension to many rankers loses the ability to find the best one, and the Swiss-tournament procedure they propose instead, which prunes a pool of 200 rankers down to a top-k shortlist for A/B testing at sub-quadratic cost. We also cover the semi-synthetic evidence on MSLR-WEB30K, Yahoo! and iStella relevance data, the 11\u201312% rate at which interleaving and A/B disagree on individual queries, and the catch: the method is only as good as the estimate of the trust curve. Source article: \"Trust Matters: Unbiased Interleaving for Ranker Selection Under User Trust Bias\" \u2014 Huawei Ireland Research Centre / Huawei Nanjing R&D (arXiv cs.IR), https://arxiv.org/abs/2611.41307 (published 2026-11).",
+      "audio": "podcasts/2026-12-01-arxiv-trust-aware-balanced-interleaving-trust-bias.m4a",
+      "cover": "podcasts/2026-12-01-arxiv-trust-aware-balanced-interleaving-trust-bias.cover.png",
+      "rss_status": "draft",
+      "cover_company": "Huawei",
+      "cover_title": "Trust-aware interleaving",
+      "cover_overline": "Search & Ranking",
+      "cover_subtitle": "False positives in ranker tests",
+      "cover_motif": "signal",
+      "podcast_source": "full_text",
+      "podcast_source_note": "uploaded https://arxiv.org/pdf/2611.41307",
+      "rss_episode_id": 3373273
     }
   ]
 }
