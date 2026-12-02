@@ -6,7 +6,7 @@
     1,
     34
   ],
-  "next_episode": 71,
+  "next_episode": 72,
   "notes": "Episode manifest for RSS.com uploads. rss_show_id holds the RSS.com podcast id for this show (discovered by title via GET /v4/podcasts on first upload, then cached here). rss_status per episode: not_uploaded -> draft -> scheduled/published. Drafts are created by automation/rss_upload.py; the OWNER publishes manually on RSS.com.",
   "episodes": [
     {
@@ -1067,6 +1067,25 @@
       "podcast_source": "full_text",
       "podcast_source_note": "uploaded https://arxiv.org/pdf/2611.41307",
       "rss_episode_id": 3373273
+    },
+    {
+      "episode": 71,
+      "season": 2,
+      "season_episode": 38,
+      "date": "2026-12-02",
+      "title": "Tencent \u2014 Spend the big model where the money is",
+      "description": "When one ad-ranking model serves more than ten thousand ad slots and the slots carrying the top fifth of requests bring in over 80% of revenue, giving every request the same oversized model is a poor use of compute. Engineers at Tencent Ads describe Moira, which treats model scaling as a budget-allocation problem: a 100-million-parameter ranker serves only the highest-value slots, ranked by historical revenue per request, while a 35-million-parameter lite branch, trained jointly on all traffic with shared embeddings, serves the rest. We walk through why training each branch only on its own tier would bias it, how the new MoMixer backbone gives scenario signals (feed versus splash, news versus video) their own pathway through gating, sparse token mixing and a scenario prefix, and the arithmetic behind the headline: 16.7 times the baseline's parameters for an 11.7% increase in serving resources, against 118% if the big model served everything. We also cover the 12-day online A/B test, which showed a 1.96% overall GMV lift (2.64% on high-value traffic, 0.64% on the rest), and what that test cannot tell you: there was no uniform-big-model arm, no confidence intervals, and part of the cost saving came from FP16 inference. Source article: \"Scenario- and Value-Aware Model Scaling for Ad Ranking on Heterogeneous Traffic\" \u2014 Tencent (arXiv cs.IR), https://arxiv.org/abs/2612.00834 (published 2026-12).",
+      "audio": "podcasts/2026-12-02-arxiv-scenario-value-aware-model-scaling-ad-ranking.m4a",
+      "cover": "podcasts/2026-12-02-arxiv-scenario-value-aware-model-scaling-ad-ranking.cover.png",
+      "rss_status": "draft",
+      "cover_company": "Tencent",
+      "cover_title": "Value-tiered model scaling",
+      "cover_overline": "Personalization & Recsys",
+      "cover_subtitle": "Big model where the revenue is",
+      "cover_motif": "signal",
+      "podcast_source": "full_text",
+      "podcast_source_note": "uploaded https://arxiv.org/pdf/2612.00834",
+      "rss_episode_id": 3377859
     }
   ]
 }
