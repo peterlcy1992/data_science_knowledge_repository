@@ -1,15 +1,47 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
     {
-      "id": "arxiv-evaluating-prediction-model-impact-observational-data",
+      "id": "arxiv-averaging-cate-strata-bayesian-partial-pooling",
       "company": "Academic (arXiv stat.ME)",
-      "title": "Evaluating Prediction Model Impact Using Observational Data: Clarifying the Implementation Pathway Before Estimation",
+      "title": "Averaging Conditional Treatment Effects within Strata via Bayesian Partial Pooling of Covariate Distributions",
       "category": "experimentation-causal",
-      "hook": "Argues that estimating the causal impact of deploying a prediction model from observational data requires first specifying how predictions change decisions (the implementation pathway).",
-      "url": "https://arxiv.org/abs/2611.38879"
+      "hook": "A Bayesian latent cluster mixture partially pools covariate distributions across strata, so standardized stratum-specific ATEs stay precise in small strata without masking heterogeneity.",
+      "url": "https://arxiv.org/abs/2612.01966"
+    },
+    {
+      "id": "arxiv-robust-treatment-estimation-high-dimensional-controls",
+      "company": "Academic (arXiv econ.EM)",
+      "title": "Robust treatment estimation with high-dimensional controls",
+      "category": "experimentation-causal",
+      "hook": "New robust moment conditions for double machine learning in partially linear models with high-dimensional controls, resilient to outliers; covers continuous/discrete and exogenous/endogenous treatments.",
+      "url": "https://arxiv.org/abs/2612.02095"
+    },
+    {
+      "id": "arxiv-sequential-stable-intervals-relevant-changes-nonstationary",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "Sequential Detection of Stable Intervals and Relevant Changes in Nonstationary Time Series",
+      "category": "forecasting-timeseries",
+      "hook": "Sequential tests for locally stationary series that first detect a stable interval (e.g. after start-up or model training), then relevant changes relative to it.",
+      "url": "https://arxiv.org/abs/2612.01962"
+    },
+    {
+      "id": "arxiv-semantic-ids-stability-continual-generative-recommendation",
+      "company": "Academic (arXiv cs.IR)",
+      "title": "Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation",
+      "category": "personalization-recsys",
+      "hook": "Refreshing semantic IDs aids adaptation but migrates old, frequent items' token targets; proposes stability-constrained ID evolution for continual generative recommendation.",
+      "url": "https://arxiv.org/abs/2612.01572"
+    },
+    {
+      "id": "arxiv-rada-online-traffic-allocation-ecommerce",
+      "company": "Academic (arXiv cs.IR)",
+      "title": "RADA: Residual-Aware Dual Adaptation for Online Traffic Allocation in E-Commerce",
+      "category": "personalization-recsys",
+      "hook": "Frames e-commerce traffic steering as online matching that minimizes transaction-value loss under periodic objectives (e.g. new-product incubation), robust to traffic shifts.",
+      "url": "https://arxiv.org/abs/2612.01571"
     },
     {
       "id": "arxiv-inference-agreement-among-analytical-specifications",
@@ -106,14 +138,6 @@
       "category": "statistical-modeling",
       "hook": "When a deployed risk model adds a data source only some patients have, patients without the new data can still change rank and drop off alert lists; splits rank compatibility by data availability.",
       "url": "https://arxiv.org/abs/2611.28968"
-    },
-    {
-      "id": "arxiv-missing-exposures-causal-inference-practical-guide",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "Addressing Missing Exposures in Causal Inference: A Practical Guide",
-      "category": "experimentation-causal",
-      "hook": "How to adapt doubly-robust estimators such as AIPW when the treatment/exposure itself is missing for some units, and which identification assumptions each approach needs.",
-      "url": "https://arxiv.org/abs/2611.33336"
     },
     {
       "id": "arxiv-onequery-multilingual-ecommerce-query-understanding",
