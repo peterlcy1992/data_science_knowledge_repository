@@ -1,15 +1,39 @@
 {
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
     {
-      "id": "arxiv-averaging-cate-strata-bayesian-partial-pooling",
+      "id": "arxiv-combining-cis-partially-identified-causal-effects",
       "company": "Academic (arXiv stat.ME)",
-      "title": "Averaging Conditional Treatment Effects within Strata via Bayesian Partial Pooling of Covariate Distributions",
+      "title": "Combining Confidence Intervals Across Data Sources for Partially Identified Causal Effects",
       "category": "experimentation-causal",
-      "hook": "A Bayesian latent cluster mixture partially pools covariate distributions across strata, so standardized stratum-specific ATEs stay precise in small strata without masking heterogeneity.",
-      "url": "https://arxiv.org/abs/2612.01966"
+      "hook": "How to merge interval evidence from several data sources when the causal effect is only partially identified (bounds rather than a point).",
+      "url": "https://arxiv.org/abs/2612.04164"
+    },
+    {
+      "id": "arxiv-dml-bounds-conditional-probability-of-benefit",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "Targeted/Double Machine Learning for Bounds on the Conditional Probability of Benefit",
+      "category": "experimentation-causal",
+      "hook": "TMLE/DML estimators for covariate-conditional bounds on the probability that treatment helps an individual, beyond the average effect.",
+      "url": "https://arxiv.org/abs/2612.04306"
+    },
+    {
+      "id": "arxiv-specification-search-remotely-sensed-weather",
+      "company": "Academic (arXiv econ.EM)",
+      "title": "Cloudy With A Chance of Significance: Specification Search and the Illusion of Exogeneity in Remotely Sensed Weather Data",
+      "category": "statistical-modeling",
+      "hook": "Shows how analyst choices among remotely sensed weather datasets and specifications can manufacture significance in 'exogenous' weather-shock designs.",
+      "url": "https://arxiv.org/abs/2612.03305"
+    },
+    {
+      "id": "netflix-glownet-low-fidelity-to-hdr",
+      "company": "Netflix",
+      "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "category": "cv-multimodal",
+      "hook": "Netflix's GlowNet model converts low-fidelity media into production-grade HDR.",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da"
     },
     {
       "id": "arxiv-robust-treatment-estimation-high-dimensional-controls",
@@ -146,14 +170,6 @@
       "category": "search-ranking",
       "hook": "A unified generative sequence-to-structure framework for the separately optimised query-understanding subtasks for multilingual e-commerce search.",
       "url": "https://arxiv.org/abs/2611.33653"
-    },
-    {
-      "id": "arxiv-e-process-stopping-rules-best-arm-identification",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "A General Framework for E-process Stopping Rules in Best-Arm Identification",
-      "category": "experimentation-causal",
-      "hook": "Replaces the Chernoff stopping rule in best-arm identification with a flexible e-process stopping rule that recovers it as a special case, with a sufficient condition for asymptotic optimality and an algorithm for generalized linear bandits.",
-      "url": "https://arxiv.org/abs/2611.31898"
     },
     {
       "id": "arxiv-within-task-hazards-ai-agents-repeated-runs",
