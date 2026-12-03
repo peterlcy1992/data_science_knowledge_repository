@@ -6,7 +6,7 @@
     1,
     34
   ],
-  "next_episode": 72,
+  "next_episode": 73,
   "notes": "Episode manifest for RSS.com uploads. rss_show_id holds the RSS.com podcast id for this show (discovered by title via GET /v4/podcasts on first upload, then cached here). rss_status per episode: not_uploaded -> draft -> scheduled/published. Drafts are created by automation/rss_upload.py; the OWNER publishes manually on RSS.com.",
   "episodes": [
     {
@@ -1086,6 +1086,25 @@
       "podcast_source": "full_text",
       "podcast_source_note": "uploaded https://arxiv.org/pdf/2612.00834",
       "rss_episode_id": 3377859
+    },
+    {
+      "episode": 72,
+      "season": 2,
+      "season_episode": 39,
+      "date": "2026-12-03",
+      "title": "Kuaishou \u2014 Let the rubric rewrite itself",
+      "description": "Search-ad relevance models are only as good as their labels, and human annotators are slow (they often watch the whole video) and disagree near grade boundaries. Researchers at Kuaishou describe REAL, a team of LLM agents that copies the human annotation workflow: analyzers gather evidence about the query and the video, a judge grades against an industry rubric, a reviewer re-examines the roughly 8% of low-confidence calls by checking the case for every other label, and between batches a feedback agent clusters the errors so a rubric agent can propose rule patches that are kept only if validation accuracy does not fall. We walk through the most striking finding, that handing an LLM the rubric written for humans helped not at all (0.665 accuracy against 0.666 with no rubric) while four rounds of self-revision lifted it to 0.745, and why a better pipeline mattered far more than a bigger judge model. We also cover the payoff: up to 10.7 points over twelve LLM-labeling baselines, ten times the human team's daily label output, and an 11-day online A/B test where adding the agent's labels to relevance training raised ad revenue 1.11% and cut the human-rated bad-case rate by 3 points, along with what to watch for: rubric patches tuned on the same kind of labels they are scored on, unequal test arms and no reported confidence intervals. Source article: \"REAL: A Rubric- and Evidence-driven Agentic Labeling Framework for Search Relevance\" \u2014 Kuaishou (arXiv cs.IR), https://arxiv.org/abs/2612.03806 (published 2026-12).",
+      "audio": "podcasts/2026-12-03-arxiv-real-agentic-relevance-labeling-kuaishou.m4a",
+      "cover": "podcasts/2026-12-03-arxiv-real-agentic-relevance-labeling-kuaishou.cover.png",
+      "rss_status": "draft",
+      "cover_company": "Kuaishou",
+      "cover_title": "Self-evolving relevance labels",
+      "cover_overline": "Search & Ranking",
+      "cover_subtitle": "Agents that rewrite the rubric",
+      "cover_motif": "signal",
+      "podcast_source": "full_text",
+      "podcast_source_note": "uploaded https://arxiv.org/pdf/2612.03806",
+      "rss_episode_id": 3381702
     }
   ]
 }
