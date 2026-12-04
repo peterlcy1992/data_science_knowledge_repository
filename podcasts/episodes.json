@@ -6,7 +6,7 @@
     1,
     34
   ],
-  "next_episode": 73,
+  "next_episode": 74,
   "notes": "Episode manifest for RSS.com uploads. rss_show_id holds the RSS.com podcast id for this show (discovered by title via GET /v4/podcasts on first upload, then cached here). rss_status per episode: not_uploaded -> draft -> scheduled/published. Drafts are created by automation/rss_upload.py; the OWNER publishes manually on RSS.com.",
   "episodes": [
     {
@@ -1105,6 +1105,25 @@
       "podcast_source": "full_text",
       "podcast_source_note": "uploaded https://arxiv.org/pdf/2612.03806",
       "rss_episode_id": 3381702
+    },
+    {
+      "episode": 73,
+      "season": 2,
+      "season_episode": 40,
+      "date": "2026-12-04",
+      "title": "Dongyue Xie \u2014 Same accuracy, different auction",
+      "description": "Ad platforms recalibrate their click-through-rate predictions and usually judge the calibrator by a single global number such as RMSE. But in a second-price ad auction the predicted CTR is multiplied by the bid to pick the winner and set the price, so what really matters is how the errors of competing ads compare. In this paper, Dongyue Xie rewrites winner flips and cost-per-click errors in terms of a \"differential log error\" between rival ads: an ad wrongly wins exactly when its relative overestimate exceeds its true margin, and a mistake shared by every ad cancels out entirely. We walk through why calibrators with identical RMSE can produce very different auctions, and the headline simulation result: on a smooth nonlinear CTR curve at the same accuracy, the standard isotonic-regression (PAV) calibrator needs about 13 times more labelled data than a monotone spline (5.07 million vs 0.38 million) and still flips winners and mis-prices clicks about 1.7 times as often, while scikit-learn's continuous version of isotonic regression behaves almost the same as the step version. We also cover the limits: every result is synthetic, with single-slot auctions and no reserve prices, and because true CTRs are never observed in production logs, these diagnostics can't yet be computed from real click data. Source article: \"Beyond Pointwise Calibration: How Relative CTR Errors Shape Ad Auction Outcomes\" \u2014 arXiv stat.AP (Dongyue Xie), https://arxiv.org/abs/2612.05056 (published 2026-12).",
+      "audio": "podcasts/2026-12-04-arxiv-relative-ctr-errors-ad-auction-calibration.m4a",
+      "cover": "podcasts/2026-12-04-arxiv-relative-ctr-errors-ad-auction-calibration.cover.png",
+      "rss_status": "draft",
+      "cover_company": "Dongyue Xie",
+      "cover_title": "Relative CTR errors in ad auctions",
+      "cover_overline": "Statistical Modeling",
+      "cover_subtitle": "Same accuracy, different auction",
+      "cover_motif": "signal",
+      "podcast_source": "full_text",
+      "podcast_source_note": "uploaded https://arxiv.org/pdf/2612.05056",
+      "rss_episode_id": 3384403
     }
   ]
 }
