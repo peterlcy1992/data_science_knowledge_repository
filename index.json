@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "categories": [
     "personalization-recsys",
     "llm-genai",
@@ -15,6 +15,170 @@
     "product-analytics"
   ],
   "articles": [
+    {
+      "id": "arxiv-relative-ctr-errors-ad-auction-calibration",
+      "title": "Beyond Pointwise Calibration: How Relative CTR Errors Shape Ad Auction Outcomes",
+      "source": "arXiv stat.AP (Dongyue Xie)",
+      "url": "https://arxiv.org/abs/2612.05056",
+      "published": "2026-12",
+      "added": "2026-12-04",
+      "category": "statistical-modeling",
+      "tags": [
+        "calibration",
+        "ctr-prediction",
+        "ad-auctions",
+        "isotonic-regression",
+        "monotone-splines",
+        "second-price-auction",
+        "model-evaluation",
+        "brier-score"
+      ],
+      "novelty": 4,
+      "file": "articles/2026-12-04-arxiv-relative-ctr-errors-ad-auction-calibration.md",
+      "deep_dived_on": "2026-12-04",
+      "sourced_via": "full-text fetch"
+    },
+    {
+      "id": "arxiv-interrupted-time-series-quantile-regression-guide",
+      "title": "Interrupted time series analysis with quantile regression: A practical guide to evaluating intervention effects across the outcome distribution",
+      "source": "UCSF (arXiv stat.ME, Ariel Linden)",
+      "url": "https://arxiv.org/abs/2612.04708",
+      "published": "2026-12",
+      "added": "2026-12-04",
+      "category": "experimentation-causal",
+      "tags": [
+        "interrupted-time-series",
+        "quantile-regression",
+        "autocorrelation",
+        "newey-west",
+        "prais-winsten",
+        "cochrane-orcutt",
+        "quasi-experiment",
+        "distributional-effects",
+        "stata"
+      ],
+      "novelty": 3,
+      "file": "articles/2026-12-04-arxiv-interrupted-time-series-quantile-regression-guide.md",
+      "deep_dived_on": null,
+      "sourced_via": "full-text fetch"
+    },
+    {
+      "id": "arxiv-leap-llm-enhanced-adaptive-designs",
+      "title": "Language Model Enhanced Adaptive Designs for Power and Participant Welfare",
+      "source": "UC Berkeley, USC & UC San Diego (arXiv stat.ME)",
+      "url": "https://arxiv.org/abs/2612.04836",
+      "published": "2026-12",
+      "added": "2026-12-04",
+      "category": "experimentation-causal",
+      "tags": [
+        "response-adaptive-randomization",
+        "cara",
+        "regression-adjustment",
+        "llm-predictions",
+        "few-shot",
+        "rag",
+        "variance-reduction",
+        "clinical-trials",
+        "valid-inference"
+      ],
+      "novelty": 3,
+      "file": "articles/2026-12-04-arxiv-leap-llm-enhanced-adaptive-designs.md",
+      "deep_dived_on": null,
+      "sourced_via": "full-text fetch"
+    },
+    {
+      "id": "arxiv-combining-cis-partially-identified-causal-effects",
+      "title": "Combining Confidence Intervals Across Data Sources for Partially Identified Causal Effects",
+      "source": "University College London (arXiv stat.ME)",
+      "url": "https://arxiv.org/abs/2612.04164",
+      "published": "2026-12",
+      "added": "2026-12-04",
+      "category": "experimentation-causal",
+      "tags": [
+        "partial-identification",
+        "sensitivity-analysis",
+        "data-fusion",
+        "intersection-bounds",
+        "marginal-sensitivity-model",
+        "confidence-intervals",
+        "sample-splitting"
+      ],
+      "novelty": 3,
+      "file": "articles/2026-12-04-arxiv-combining-cis-partially-identified-causal-effects.md",
+      "deep_dived_on": null,
+      "sourced_via": "full-text fetch",
+      "discovered_via": "catalog.json backlog (arXiv listing)"
+    },
+    {
+      "id": "booking-measuring-hypothesis-quality",
+      "title": "A problem well-defined is half solved: Measuring Hypothesis Quality at Booking.com",
+      "source": "Booking.com ML & DS Blog",
+      "url": "https://booking.ai/a-problem-well-defined-is-half-solved-measuring-hypothesis-quality-at-booking-com-a85e845178a3",
+      "published": "2026-09",
+      "added": "2026-12-04",
+      "category": "experimentation-causal",
+      "tags": [
+        "experimentation-platform",
+        "hypothesis-quality",
+        "a-b-testing",
+        "llm-checker",
+        "experimentation-culture",
+        "metric-design",
+        "booking"
+      ],
+      "novelty": 3,
+      "file": "articles/2026-12-04-booking-measuring-hypothesis-quality.md",
+      "deep_dived_on": null,
+      "sourced_via": "full-text fetch",
+      "discovered_via": "catalog.json backlog (Booking.com blog feed)"
+    },
+    {
+      "id": "arxiv-lookahead-bias-llms-measurement-mitigation",
+      "title": "Lookahead Bias in Large Language Models: Measurement and Mitigation",
+      "source": "UC San Diego, CUHK, WashU & Univ. of Iowa (arXiv q-fin.GN / econ.EM)",
+      "url": "https://arxiv.org/abs/2612.05165",
+      "published": "2026-12",
+      "added": "2026-12-04",
+      "category": "llm-genai",
+      "tags": [
+        "lookahead-bias",
+        "training-leakage",
+        "backtesting",
+        "entity-neutering",
+        "chronologically-consistent-models",
+        "memorization",
+        "finance",
+        "evaluation"
+      ],
+      "novelty": 3,
+      "file": "articles/2026-12-04-arxiv-lookahead-bias-llms-measurement-mitigation.md",
+      "deep_dived_on": null,
+      "sourced_via": "full-text fetch"
+    },
+    {
+      "id": "arxiv-shopee-business-controllable-autoregressive-reranking",
+      "title": "Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation",
+      "source": "Shopee (arXiv cs.IR)",
+      "url": "https://arxiv.org/abs/2612.04447",
+      "published": "2026-12",
+      "added": "2026-12-04",
+      "category": "personalization-recsys",
+      "tags": [
+        "re-ranking",
+        "autoregressive",
+        "generative-recommendation",
+        "transformer",
+        "serving-latency",
+        "business-rules",
+        "a-b-testing",
+        "e-commerce",
+        "shopee"
+      ],
+      "novelty": 3,
+      "file": "articles/2026-12-04-arxiv-shopee-business-controllable-autoregressive-reranking.md",
+      "deep_dived_on": null,
+      "sourced_via": "full-text fetch"
+    },
     {
       "id": "arxiv-real-agentic-relevance-labeling-kuaishou",
       "title": "REAL: A Rubric- and Evidence-driven Agentic Labeling Framework for Search Relevance",

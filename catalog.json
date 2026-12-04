@@ -1,15 +1,55 @@
 {
   "version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
     {
-      "id": "arxiv-combining-cis-partially-identified-causal-effects",
+      "id": "arxiv-bayesian-imputation-cate-missing-binary-treatments",
       "company": "Academic (arXiv stat.ME)",
-      "title": "Combining Confidence Intervals Across Data Sources for Partially Identified Causal Effects",
+      "title": "Bayesian Imputation for Conditional Average Treatment Effect Estimation with Missing Binary Treatments",
       "category": "experimentation-causal",
-      "hook": "How to merge interval evidence from several data sources when the causal effect is only partially identified (bounds rather than a point).",
-      "url": "https://arxiv.org/abs/2612.04164"
+      "hook": "BART outcome model plus probit propensity and a missing-covariate model, fitted by Gibbs sampling, to estimate subgroup treatment effects when the treatment indicator itself (as well as outcomes and covariates) can be missing.",
+      "url": "https://arxiv.org/abs/2612.04553"
+    },
+    {
+      "id": "arxiv-rate-adaptive-estimator-external-data",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "A Rate-Adaptive Estimator using External Data",
+      "category": "statistical-modeling",
+      "hook": "Combines internal and external-data estimators with an unconventional weighting scheme aiming to improve the convergence rate, not just efficiency, beyond transfer learning and prediction-powered inference.",
+      "url": "https://arxiv.org/abs/2612.05030"
+    },
+    {
+      "id": "arxiv-gaussian-process-fiscal-revenue-forecasting",
+      "company": "Academic (arXiv stat.AP)",
+      "title": "Gaussian process forecasting of fiscal revenue: probabilistic forecasts from short annual series",
+      "category": "forecasting-timeseries",
+      "hook": "First out-of-sample evaluation of GP regression for fiscal revenue: a theta forecast as the prior mean, with a GP on window-selected lagged indicators modelling the deviation, for short annual series with many collinear predictors.",
+      "url": "https://arxiv.org/abs/2612.04903"
+    },
+    {
+      "id": "arxiv-online-active-testing-unbiased-risk-streams",
+      "company": "Academic (arXiv stat.ML)",
+      "title": "Online Active Testing: Adaptive Importance Sampling for Unbiased Risk Estimation in Data Streams",
+      "category": "statistical-modeling",
+      "hook": "Unbiased online estimation of a deployed model's risk under a labelling budget, deciding immediately whether to label each streaming point via adaptive importance sampling.",
+      "url": "https://arxiv.org/abs/2612.05567"
+    },
+    {
+      "id": "arxiv-cost-of-balance-order-sampled-model-comparisons",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "The Cost of Balance in Order-Sampled Model Comparisons",
+      "category": "statistical-modeling",
+      "hook": "How two models should share a limited sample of answer orders when estimating their accuracy gap on multiple-choice evals: exact position balance has a worst-case variance cost, with minimax designs derived for small budgets.",
+      "url": "https://arxiv.org/abs/2612.04425"
+    },
+    {
+      "id": "arxiv-directed-upstream-learning-frozen-recommenders",
+      "company": "Academic (arXiv cs.IR)",
+      "title": "Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders",
+      "category": "personalization-recsys",
+      "hook": "Adapts an upstream model to complement a frozen serving ranker through an additive interface, using recommendation supervision as a direction plus a semantic anchor, instead of fine-tuning that over-specializes the upstream.",
+      "url": "https://arxiv.org/abs/2612.04678"
     },
     {
       "id": "arxiv-dml-bounds-conditional-probability-of-benefit",
@@ -122,14 +162,6 @@
       "category": "experimentation-causal",
       "hook": "Systematic review of 36 health/biostatistics studies (2010–Oct 2025) on how inference is conducted and evaluated when allocation adapts to accrued outcomes, including bandit-based designs.",
       "url": "https://arxiv.org/abs/2611.28380"
-    },
-    {
-      "id": "booking-measuring-hypothesis-quality",
-      "company": "Booking.com",
-      "title": "A problem well-defined is half solved: Measuring Hypothesis Quality at Booking.com",
-      "category": "experimentation-causal",
-      "hook": "Booking.com on measuring the quality of experiment hypotheses before tests run (Sept 2026 post).",
-      "url": "https://booking.ai/a-problem-well-defined-is-half-solved-measuring-hypothesis-quality-at-booking-com-a85e845178a3"
     },
     {
       "id": "arxiv-comments-jackknife-standard-errors-clustered-regression",
