@@ -1,8 +1,48 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
+    {
+      "id": "arxiv-causal-inference-positive-unlabeled-treatments",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "Causal inference with positive-unlabeled treatments",
+      "category": "experimentation-causal",
+      "hook": "Treatment status is only partly ascertained: observed treated units are a subset, and the 'untreated' group mixes untreated and unrecorded-treated units — borrowing positive-unlabeled (PU) learning for causal effect estimation.",
+      "url": "https://arxiv.org/abs/2612.06966"
+    },
+    {
+      "id": "arxiv-efficient-did-multiple-periods-right-censoring",
+      "company": "Academic (arXiv stat.ME / econ.EM)",
+      "title": "Semiparametrically Efficient Difference-in-Differences Estimation with Multiple Time Points under Right Censoring",
+      "category": "experimentation-causal",
+      "hook": "Extends Callaway–Sant'Anna-style multi-period/staggered DiD to right-censored panels under sequential missingness at random, with efficient influence functions and valid inference.",
+      "url": "https://arxiv.org/abs/2612.07557"
+    },
+    {
+      "id": "arxiv-correcting-split-sample-skill-scores-noisy-baseline",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "Correcting Split-Sample Skill Scores for a Noisy Baseline",
+      "category": "statistical-modeling",
+      "hook": "When the baseline in a skill score is itself a noisy training-data average, its noise survives split-sample scoring; a disattenuation correction R* = 1 − (1 − R)/(1 − q) fixes the absolute level.",
+      "url": "https://arxiv.org/abs/2612.06889"
+    },
+    {
+      "id": "arxiv-scenario-based-comparison-multivariate-forecasting-methods",
+      "company": "Academic (arXiv stat.ME / econ.EM)",
+      "title": "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series",
+      "category": "forecasting-timeseries",
+      "hook": "VAR vs tree ensembles, SVR and deep nets across five controlled simulation scenarios (seasonality, outliers, heteroskedasticity…) plus seven Italian macro indicators.",
+      "url": "https://arxiv.org/abs/2612.07826"
+    },
+    {
+      "id": "google-commitment-tuning-reasoning-without-rationales",
+      "company": "Google Research",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "category": "llm-genai",
+      "hook": "Google Research post on training reasoning models without human-annotated rationales.",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+    },
     {
       "id": "arxiv-bayesian-imputation-cate-missing-binary-treatments",
       "company": "Academic (arXiv stat.ME)",
@@ -20,28 +60,12 @@
       "url": "https://arxiv.org/abs/2612.05030"
     },
     {
-      "id": "arxiv-gaussian-process-fiscal-revenue-forecasting",
-      "company": "Academic (arXiv stat.AP)",
-      "title": "Gaussian process forecasting of fiscal revenue: probabilistic forecasts from short annual series",
-      "category": "forecasting-timeseries",
-      "hook": "First out-of-sample evaluation of GP regression for fiscal revenue: a theta forecast as the prior mean, with a GP on window-selected lagged indicators modelling the deviation, for short annual series with many collinear predictors.",
-      "url": "https://arxiv.org/abs/2612.04903"
-    },
-    {
       "id": "arxiv-online-active-testing-unbiased-risk-streams",
       "company": "Academic (arXiv stat.ML)",
       "title": "Online Active Testing: Adaptive Importance Sampling for Unbiased Risk Estimation in Data Streams",
       "category": "statistical-modeling",
       "hook": "Unbiased online estimation of a deployed model's risk under a labelling budget, deciding immediately whether to label each streaming point via adaptive importance sampling.",
       "url": "https://arxiv.org/abs/2612.05567"
-    },
-    {
-      "id": "arxiv-cost-of-balance-order-sampled-model-comparisons",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "The Cost of Balance in Order-Sampled Model Comparisons",
-      "category": "statistical-modeling",
-      "hook": "How two models should share a limited sample of answer orders when estimating their accuracy gap on multiple-choice evals: exact position balance has a worst-case variance cost, with minimax designs derived for small budgets.",
-      "url": "https://arxiv.org/abs/2612.04425"
     },
     {
       "id": "arxiv-directed-upstream-learning-frozen-recommenders",
@@ -58,14 +82,6 @@
       "category": "experimentation-causal",
       "hook": "TMLE/DML estimators for covariate-conditional bounds on the probability that treatment helps an individual, beyond the average effect.",
       "url": "https://arxiv.org/abs/2612.04306"
-    },
-    {
-      "id": "arxiv-specification-search-remotely-sensed-weather",
-      "company": "Academic (arXiv econ.EM)",
-      "title": "Cloudy With A Chance of Significance: Specification Search and the Illusion of Exogeneity in Remotely Sensed Weather Data",
-      "category": "statistical-modeling",
-      "hook": "Shows how analyst choices among remotely sensed weather datasets and specifications can manufacture significance in 'exogenous' weather-shock designs.",
-      "url": "https://arxiv.org/abs/2612.03305"
     },
     {
       "id": "netflix-glownet-low-fidelity-to-hdr",
