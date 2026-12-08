@@ -1,15 +1,55 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
     {
-      "id": "arxiv-causal-inference-positive-unlabeled-treatments",
+      "id": "arxiv-geodesic-synthetic-control-augmentation-did",
       "company": "Academic (arXiv stat.ME)",
-      "title": "Causal inference with positive-unlabeled treatments",
+      "title": "Geodesic Synthetic Control: Augmentation and Difference-in-Differences",
       "category": "experimentation-causal",
-      "hook": "Treatment status is only partly ascertained: observed treated units are a subset, and the 'untreated' group mixes untreated and unrecorded-treated units — borrowing positive-unlabeled (PU) learning for causal effect estimation.",
-      "url": "https://arxiv.org/abs/2612.06966"
+      "hook": "Extends augmented synthetic control and synthetic DiD to outcomes that are distributions or covariance matrices by carrying corrections along geodesics (AGSC, GSDID), with identification under geodesic parallel trends.",
+      "url": "https://arxiv.org/abs/2612.10472"
+    },
+    {
+      "id": "arxiv-when-do-balancing-weights-help-cate",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "When Do Balancing Weights Help CATE Estimation?",
+      "category": "experimentation-causal",
+      "hook": "Within the RD-learner, isolates a CATE bias term equal to local weighted treatment imbalance times main-effect error; tests when balancing weights help on simulations, IHDP and ACIC 2016.",
+      "url": "https://arxiv.org/abs/2612.08393"
+    },
+    {
+      "id": "arxiv-chat-first-data-analytics-prompt2analytics",
+      "company": "Academic (arXiv econ.EM)",
+      "title": "Chat-First Data Analytics",
+      "category": "product-analytics",
+      "hook": "An LLM interprets intent and picks pre-validated econometric methods; only metadata and aggregates leave the machine, never the dataset (prompt2analytics library).",
+      "url": "https://arxiv.org/abs/2612.11415"
+    },
+    {
+      "id": "arxiv-rank-preservation-empirical-monte-carlo-causal",
+      "company": "Academic (arXiv stat.ME / econ.EM)",
+      "title": "Formalizing and Evaluating Rank Preservation in Empirical Monte Carlo Studies of Causal Estimators",
+      "category": "statistical-modeling",
+      "hook": "Do simulation benchmarks fitted to real data reproduce the estimator rankings the true data-generating process would give? Formalises benchmarks as (dataset law, reference estimand) pairs and compares outcome simulators.",
+      "url": "https://arxiv.org/abs/2612.08084"
+    },
+    {
+      "id": "arxiv-auditing-llm-generated-survey-responses",
+      "company": "Academic (arXiv stat.AP)",
+      "title": "Auditing the Validity of LLM-Generated Survey Responses: An Exploratory Evaluation of Nonresponse, Respondent Linkage, and Calibration",
+      "category": "statistical-modeling",
+      "hook": "Matching margins is not enough: an audit protocol (response codes, reassignment among comparable respondents, known-item baselines, output diversity) applied to CEP 91 and the 2024 GSS with three LLMs.",
+      "url": "https://arxiv.org/abs/2612.09959"
+    },
+    {
+      "id": "arxiv-model-edge-or-miscalibration-polymarket-tennis",
+      "company": "Academic (arXiv stat.AP)",
+      "title": "Model Edge or Model Miscalibration? A Prospective Test on Polymarket Tennis",
+      "category": "forecasting-timeseries",
+      "hook": "Prospectively logged live forecasts (5,498 resolved observations) separate genuine information edge from miscalibration; the market is calibrated, the models aren't, and a naive negative edge coefficient is omitted-variable bias.",
+      "url": "https://arxiv.org/abs/2612.08019"
     },
     {
       "id": "arxiv-efficient-did-multiple-periods-right-censoring",
@@ -18,14 +58,6 @@
       "category": "experimentation-causal",
       "hook": "Extends Callaway–Sant'Anna-style multi-period/staggered DiD to right-censored panels under sequential missingness at random, with efficient influence functions and valid inference.",
       "url": "https://arxiv.org/abs/2612.07557"
-    },
-    {
-      "id": "arxiv-correcting-split-sample-skill-scores-noisy-baseline",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "Correcting Split-Sample Skill Scores for a Noisy Baseline",
-      "category": "statistical-modeling",
-      "hook": "When the baseline in a skill score is itself a noisy training-data average, its noise survives split-sample scoring; a disattenuation correction R* = 1 − (1 − R)/(1 − q) fixes the absolute level.",
-      "url": "https://arxiv.org/abs/2612.06889"
     },
     {
       "id": "arxiv-scenario-based-comparison-multivariate-forecasting-methods",
