@@ -1,8 +1,56 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
+    {
+      "id": "arxiv-causal-decomposition-group-differences-msd-coupling",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "Causal Decomposition of Group Differences: Identification Regimes, Optimal Coupling, and Doubly Robust Estimation",
+      "category": "experimentation-causal",
+      "hook": "When does a structure-vs-composition (Oaxaca-style) decomposition of a group gap have causal meaning? Reads the model-agnostic decomposition's switches as interventions, pairs groups by a minimum-switching-distortion coupling, and gives identification regimes plus doubly robust estimation.",
+      "url": "https://arxiv.org/abs/2612.12544"
+    },
+    {
+      "id": "arxiv-propensity-weights-win-ratio-variance",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "Uncertain about uncertainty? The use of propensity score weights in win ratio estimation",
+      "category": "statistical-modeling",
+      "hook": "Simulations on whether propensity-score estimation uncertainty must enter variance estimation for weighted win statistics (ATE, overlap, ATT weights; fixed vs re-estimated propensities in resampling).",
+      "url": "https://arxiv.org/abs/2612.11875"
+    },
+    {
+      "id": "arxiv-geounicp-geographic-conformal-prediction-design",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "GeoUniCP: Geographic Conformal Prediction Whose Validity Follows the Observation Design",
+      "category": "statistical-modeling",
+      "hook": "Geographic conformal intervals that take locality from neighbours but validity from how places were sampled (probability, cluster, convenience or audit designs), with existing local methods as special cases.",
+      "url": "https://arxiv.org/abs/2612.12519"
+    },
+    {
+      "id": "arxiv-factorroute-cost-aware-conformal-llm-routing",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "FactorRoute: Cost-Aware Conformal Routing of Large Language Models",
+      "category": "llm-genai",
+      "hook": "Adds a one-factor copula for residual query difficulty on top of an existing router's marginal failure probabilities to estimate joint failures of LLM subsets, guiding cost-minimising model ordering under risk control.",
+      "url": "https://arxiv.org/abs/2612.12473"
+    },
+    {
+      "id": "arxiv-recscale-recursive-sharing-sequential-recommendation",
+      "company": "Academic (arXiv cs.IR)",
+      "title": "RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation",
+      "category": "personalization-recsys",
+      "hook": "Decouples computational depth from independent parameters in sequential recommenders via recursive weight sharing plus depth-specific low-rank adapters, on HSTU and Mamba-2 encoders across four Amazon datasets.",
+      "url": "https://arxiv.org/abs/2612.12107"
+    },
+    {
+      "id": "google-flood-forecasting-wmo-pilot",
+      "company": "Google Research",
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "category": "forecasting-timeseries",
+      "hook": "Google Research's pilot with the World Meteorological Organization on adapting global flood-forecasting models to local river forecasting.",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+    },
     {
       "id": "arxiv-geodesic-synthetic-control-augmentation-did",
       "company": "Academic (arXiv stat.ME)",
@@ -10,14 +58,6 @@
       "category": "experimentation-causal",
       "hook": "Extends augmented synthetic control and synthetic DiD to outcomes that are distributions or covariance matrices by carrying corrections along geodesics (AGSC, GSDID), with identification under geodesic parallel trends.",
       "url": "https://arxiv.org/abs/2612.10472"
-    },
-    {
-      "id": "arxiv-when-do-balancing-weights-help-cate",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "When Do Balancing Weights Help CATE Estimation?",
-      "category": "experimentation-causal",
-      "hook": "Within the RD-learner, isolates a CATE bias term equal to local weighted treatment imbalance times main-effect error; tests when balancing weights help on simulations, IHDP and ACIC 2016.",
-      "url": "https://arxiv.org/abs/2612.08393"
     },
     {
       "id": "arxiv-chat-first-data-analytics-prompt2analytics",
@@ -42,14 +82,6 @@
       "category": "statistical-modeling",
       "hook": "Matching margins is not enough: an audit protocol (response codes, reassignment among comparable respondents, known-item baselines, output diversity) applied to CEP 91 and the 2024 GSS with three LLMs.",
       "url": "https://arxiv.org/abs/2612.09959"
-    },
-    {
-      "id": "arxiv-model-edge-or-miscalibration-polymarket-tennis",
-      "company": "Academic (arXiv stat.AP)",
-      "title": "Model Edge or Model Miscalibration? A Prospective Test on Polymarket Tennis",
-      "category": "forecasting-timeseries",
-      "hook": "Prospectively logged live forecasts (5,498 resolved observations) separate genuine information edge from miscalibration; the market is calibrated, the models aren't, and a naive negative edge coefficient is omitted-variable bias.",
-      "url": "https://arxiv.org/abs/2612.08019"
     },
     {
       "id": "arxiv-efficient-did-multiple-periods-right-censoring",
