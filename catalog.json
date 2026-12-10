@@ -1,8 +1,56 @@
 {
   "version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
+    {
+      "id": "arxiv-perturbed-cross-validation-short-panel-policy-evaluation",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "Adaptive Ensemble Learning for Short-Panel Policy Evaluation: Evidence from Soda Taxes",
+      "category": "experimentation-causal",
+      "hook": "Perturbed cross-validation (PCV) weights competing comparison-group estimators by how often each wins under mean-preserving outcome perturbations, for when a few pre-treatment years are too few for ordinary CV. Applied to San Francisco's 2018 soda tax: no detectable effect on adult obesity.",
+      "url": "https://arxiv.org/abs/2612.14175"
+    },
+    {
+      "id": "arxiv-functional-difference-in-differences",
+      "company": "Academic (arXiv econ.EM)",
+      "title": "Functional Difference-in-Differences",
+      "category": "experimentation-causal",
+      "hook": "DiD for curve-valued outcomes: pointwise parallel trends, TWFE event-study run at every point of the curve, multiplier-bootstrap simultaneous bands, and equivalence pre-trend tests in sup/mean/RMS norms.",
+      "url": "https://arxiv.org/abs/2612.15145"
+    },
+    {
+      "id": "arxiv-multivariate-betting-sequential-mean-testing",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "Multivariate Betting: Leveraging the Covariance for Sequential Mean Testing",
+      "category": "statistical-modeling",
+      "hook": "E-processes for multivariate one-sided mean tests whose bets exploit the covariance between coordinates, compared with averaging per-coordinate e-processes; relevant to anytime-valid testing of several metrics at once.",
+      "url": "https://arxiv.org/abs/2612.14533"
+    },
+    {
+      "id": "arxiv-instrument-selection-under-heterogeneity",
+      "company": "Academic (arXiv stat.ME / econ.EM)",
+      "title": "On Instrument Selection Under Heterogeneity",
+      "category": "experimentation-causal",
+      "hook": "Shows plurality-vote and Lasso instrument-selection methods can fail to recover positively weighted averages of causal effects under heterogeneous effects, even with a strict majority of valid, monotone instruments.",
+      "url": "https://arxiv.org/abs/2612.14104"
+    },
+    {
+      "id": "arxiv-ltv-gpt-any-horizon-lifetime-value",
+      "company": "Alibaba Taobao & Tmall / MBZUAI (arXiv cs.IR)",
+      "title": "LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction",
+      "category": "product-analytics",
+      "hook": "Generates the daily value trajectory autoregressively so one model gives cumulative LTV at any horizon, tackling value-bin discretisation loss, exposure bias and zero-inflated long-tailed value (WSDM '27).",
+      "url": "https://arxiv.org/abs/2612.11153"
+    },
+    {
+      "id": "arxiv-objective-vs-subjective-content-understanding-short-video",
+      "company": "Academic / industry (arXiv cs.IR)",
+      "title": "Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast",
+      "category": "personalization-recsys",
+      "hook": "Measures how far frozen multimodal foundation-model embeddings fall short of interaction-tuned embeddings for forecasting short-video engagement, questioning cold-start and semantic-ID pipelines built on frozen encoders.",
+      "url": "https://arxiv.org/abs/2612.14174"
+    },
     {
       "id": "arxiv-causal-decomposition-group-differences-msd-coupling",
       "company": "Academic (arXiv stat.ME)",
@@ -10,14 +58,6 @@
       "category": "experimentation-causal",
       "hook": "When does a structure-vs-composition (Oaxaca-style) decomposition of a group gap have causal meaning? Reads the model-agnostic decomposition's switches as interventions, pairs groups by a minimum-switching-distortion coupling, and gives identification regimes plus doubly robust estimation.",
       "url": "https://arxiv.org/abs/2612.12544"
-    },
-    {
-      "id": "arxiv-propensity-weights-win-ratio-variance",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "Uncertain about uncertainty? The use of propensity score weights in win ratio estimation",
-      "category": "statistical-modeling",
-      "hook": "Simulations on whether propensity-score estimation uncertainty must enter variance estimation for weighted win statistics (ATE, overlap, ATT weights; fixed vs re-estimated propensities in resampling).",
-      "url": "https://arxiv.org/abs/2612.11875"
     },
     {
       "id": "arxiv-geounicp-geographic-conformal-prediction-design",
@@ -50,14 +90,6 @@
       "category": "forecasting-timeseries",
       "hook": "Google Research's pilot with the World Meteorological Organization on adapting global flood-forecasting models to local river forecasting.",
       "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
-    },
-    {
-      "id": "arxiv-geodesic-synthetic-control-augmentation-did",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "Geodesic Synthetic Control: Augmentation and Difference-in-Differences",
-      "category": "experimentation-causal",
-      "hook": "Extends augmented synthetic control and synthetic DiD to outcomes that are distributions or covariance matrices by carrying corrections along geodesics (AGSC, GSDID), with identification under geodesic parallel trends.",
-      "url": "https://arxiv.org/abs/2612.10472"
     },
     {
       "id": "arxiv-chat-first-data-analytics-prompt2analytics",
