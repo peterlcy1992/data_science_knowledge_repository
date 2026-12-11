@@ -1,8 +1,56 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
+    {
+      "id": "arxiv-anytime-valid-llm-evaluation-adaptive-generation-depth",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+      "category": "statistical-modeling",
+      "hook": "Treats generations from the same task as clustered, not independent, and studies the breadth (more tasks) vs depth (more generations per task) trade-off in sequential paired model comparison with a task-level aGRAPA e-process and a cost-aware, effect-aware depth rule.",
+      "url": "https://arxiv.org/abs/2612.17256"
+    },
+    {
+      "id": "arxiv-moving-window-fdp-online-multiple-testing",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "Moving-Window FDP-Guided Adaptive Online Multiple Testing",
+      "category": "statistical-modeling",
+      "hook": "Online multiple testing with feedback that controls the false discovery proportion over the last w tests (FDP_w) and lets testing resume after thresholds go inactive — relevant to long-running alerting and experiment streams.",
+      "url": "https://arxiv.org/abs/2612.16292"
+    },
+    {
+      "id": "arxiv-ate-bounds-outcome-dependent-instruments",
+      "company": "Academic (arXiv econ.EM)",
+      "title": "Analytical Average Treatment Effect Bounds with Outcome-Dependent Instruments",
+      "category": "experimentation-causal",
+      "hook": "Outer bounds on the ATE when an instrument is independent of treatment resistance but still associated with potential outcomes, using known directional restrictions and local-IV components.",
+      "url": "https://arxiv.org/abs/2612.17164"
+    },
+    {
+      "id": "arxiv-matching-based-evaluation-dynamic-treatment-regimes",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "Matching-Based Evaluation for Dynamic Treatment Regimes",
+      "category": "experimentation-causal",
+      "hook": "Matching-based approach to evaluating dynamic (sequential) treatment regimes — a companion to matching-based CATE assessment.",
+      "url": "https://arxiv.org/abs/2612.16068"
+    },
+    {
+      "id": "arxiv-rolgal-robust-cvr-guardrail-guided-labeling",
+      "company": "Academic / Industrial (arXiv cs.IR)",
+      "title": "RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling",
+      "category": "personalization-recsys",
+      "hook": "Continual CVR training in ads ranking is hit by non-stationary label noise (accidental clicks, delayed attribution, system artifacts); RoLGaL combines label diffusion, guardrail-guided correction and multi-head auxiliary heads to avoid catastrophic forgetting.",
+      "url": "https://arxiv.org/abs/2612.15876"
+    },
+    {
+      "id": "arxiv-netease-onemodel-keyword-natural-language-query-understanding",
+      "company": "NetEase Cloud Music (arXiv cs.IR)",
+      "title": "One Model, Two Query Worlds: Unifying Keyword and Natural-Language Query Understanding at NetEase Cloud Music",
+      "category": "search-ranking",
+      "hook": "Unifies a BERT keyword-search pipeline and an LLM-based natural-language music assistant into one query-understanding model, tackling asymmetric labels, cross-source noise, and the gap between semantic plausibility and retrieval utility.",
+      "url": "https://arxiv.org/abs/2612.16518"
+    },
     {
       "id": "arxiv-perturbed-cross-validation-short-panel-policy-evaluation",
       "company": "Academic (arXiv stat.ME)",
@@ -10,22 +58,6 @@
       "category": "experimentation-causal",
       "hook": "Perturbed cross-validation (PCV) weights competing comparison-group estimators by how often each wins under mean-preserving outcome perturbations, for when a few pre-treatment years are too few for ordinary CV. Applied to San Francisco's 2018 soda tax: no detectable effect on adult obesity.",
       "url": "https://arxiv.org/abs/2612.14175"
-    },
-    {
-      "id": "arxiv-functional-difference-in-differences",
-      "company": "Academic (arXiv econ.EM)",
-      "title": "Functional Difference-in-Differences",
-      "category": "experimentation-causal",
-      "hook": "DiD for curve-valued outcomes: pointwise parallel trends, TWFE event-study run at every point of the curve, multiplier-bootstrap simultaneous bands, and equivalence pre-trend tests in sup/mean/RMS norms.",
-      "url": "https://arxiv.org/abs/2612.15145"
-    },
-    {
-      "id": "arxiv-multivariate-betting-sequential-mean-testing",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "Multivariate Betting: Leveraging the Covariance for Sequential Mean Testing",
-      "category": "statistical-modeling",
-      "hook": "E-processes for multivariate one-sided mean tests whose bets exploit the covariance between coordinates, compared with averaging per-coordinate e-processes; relevant to anytime-valid testing of several metrics at once.",
-      "url": "https://arxiv.org/abs/2612.14533"
     },
     {
       "id": "arxiv-instrument-selection-under-heterogeneity",
