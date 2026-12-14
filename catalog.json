@@ -1,15 +1,39 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
     {
-      "id": "arxiv-anytime-valid-llm-evaluation-adaptive-generation-depth",
+      "id": "arxiv-sensitivity-bayesian-causal-binary-outcomes-copula",
       "company": "Academic (arXiv stat.ME)",
-      "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
-      "category": "statistical-modeling",
-      "hook": "Treats generations from the same task as clustered, not independent, and studies the breadth (more tasks) vs depth (more generations per task) trade-off in sequential paired model comparison with a task-level aGRAPA e-process and a cost-aware, effect-aware depth rule.",
-      "url": "https://arxiv.org/abs/2612.17256"
+      "title": "Sensitivity analysis for Bayesian causal inference from randomized experiments with binary outcomes",
+      "category": "experimentation-causal",
+      "hook": "Gaussian-copula sensitivity parameter for the unidentified dependence between binary potential outcomes, giving a more stable posterior ATE than the Ding–Dasgupta parameterization; extends to 2^K factorial experiments, illustrated on an audit study of racial discrimination in access to lawyers.",
+      "url": "https://arxiv.org/abs/2612.17635"
+    },
+    {
+      "id": "arxiv-adaptive-data-fusion-misaligned-outcomes-control-variates",
+      "company": "Academic (arXiv stat.ME)",
+      "title": "Adaptive Data Fusion with Misaligned Outcomes Using Control Variates",
+      "category": "experimentation-causal",
+      "hook": "When the primary outcome is measured only in the target study, shared secondary outcomes from an auxiliary study can still sharpen the treatment-effect estimate via control variates, with adaptivity to limit bias.",
+      "url": "https://arxiv.org/abs/2612.17615"
+    },
+    {
+      "id": "arxiv-geometric-signatures-compounding-error-sequential-recommendation",
+      "company": "Academic (arXiv cs.IR)",
+      "title": "Geometric Signatures of Compounding Error in Sequential Recommendation",
+      "category": "personalization-recsys",
+      "hook": "Studies how errors compound in sequential recommenders and the geometric signatures they leave in representation space.",
+      "url": "https://arxiv.org/abs/2612.14596"
+    },
+    {
+      "id": "arxiv-factorizing-sequences-generative-recommendation",
+      "company": "Academic (arXiv cs.IR)",
+      "title": "Factorizing Sequences for Generative Recommendation",
+      "category": "personalization-recsys",
+      "hook": "Factorizes user interaction sequences for generative (semantic-ID style) recommendation.",
+      "url": "https://arxiv.org/abs/2612.17611"
     },
     {
       "id": "arxiv-moving-window-fdp-online-multiple-testing",
@@ -250,14 +274,6 @@
       "category": "personalization-recsys",
       "hook": "Frames e-commerce traffic steering as online matching that minimizes transaction-value loss under periodic objectives (e.g. new-product incubation), robust to traffic shifts.",
       "url": "https://arxiv.org/abs/2612.01571"
-    },
-    {
-      "id": "arxiv-inference-agreement-among-analytical-specifications",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "Inference on Agreement Among Analytical Specifications",
-      "category": "statistical-modeling",
-      "hook": "Formal inference for multiverse/specification-curve analyses: how much do reasonable alternative analyses of the same data agree?",
-      "url": "https://arxiv.org/abs/2611.40373"
     },
     {
       "id": "arxiv-llm-synthetic-survey-data-inference-review",
