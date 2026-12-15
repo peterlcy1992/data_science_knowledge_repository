@@ -1,8 +1,40 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
+    {
+      "id": "arxiv-arl-control-meaningless-sequential-change-detection",
+      "company": "Academic (arXiv stat.ME) — Aaditya Ramdas",
+      "title": "Why ARL control (alone) can be meaningless in sequential change detection, and a fix",
+      "category": "forecasting-timeseries",
+      "hook": "Constructs a detector with ARL exactly b and worst-case detection delay two for a change that no test can distinguish from the pre-change class, and argues for supplementing ARL with stronger false-alarm guarantees — relevant to metric-monitoring and alerting calibration.",
+      "url": "https://arxiv.org/abs/2612.19498"
+    },
+    {
+      "id": "arxiv-overlap-calibration-weights-treatment-comparison",
+      "company": "Academic (arXiv stat.ME) — Jixian Wang",
+      "title": "Overlap calibration weights for optimal treatment comparison",
+      "category": "experimentation-causal",
+      "hook": "Weights subjects in both populations (rather than one to match the other) so weighted covariates balance with less weight variability — a calibration analogue of propensity-score overlap weights, with mean-squares and entropy distances.",
+      "url": "https://arxiv.org/abs/2612.22419"
+    },
+    {
+      "id": "arxiv-keep-defeating-defaults-recsys-reproducibility",
+      "company": "Academic (arXiv cs.IR) — Benigni, Cremonesi, Ferrari Dacrema, Jannach et al.",
+      "title": "Keep Defeating Defaults? An Update to a Worrying Analysis of Reproducibility and Progress in Recommender Systems",
+      "category": "personalization-recsys",
+      "hook": "Revisits the 2019 'worrying analysis' by trying to reproduce seven recent papers from a premier recsys venue, with a three-way comparison of published numbers, original code and ported reimplementations plus a relative-error and significance-based reproducibility criterion.",
+      "url": "https://arxiv.org/abs/2612.20728"
+    },
+    {
+      "id": "arxiv-ai-visibility-score-geo-brand-noise",
+      "company": "Ranqo (arXiv cs.IR)",
+      "title": "What Does an AI Visibility Score Measure? Separating the Brand from the Noise in GEO",
+      "category": "product-analytics",
+      "hook": "Pre-registered experiment: 2,016 Claude answers to 96 buyer questions (60,480 brand checks); 51.4% of variation is the brand, 29.6% brand-by-question fit, 3.0% day — with 20 questions a 20–40% brand must move ~18 points (≈31 if the question list changes) before a change is real.",
+      "url": "https://arxiv.org/abs/2612.20318"
+    },
     {
       "id": "arxiv-sensitivity-bayesian-causal-binary-outcomes-copula",
       "company": "Academic (arXiv stat.ME)",
@@ -10,14 +42,6 @@
       "category": "experimentation-causal",
       "hook": "Gaussian-copula sensitivity parameter for the unidentified dependence between binary potential outcomes, giving a more stable posterior ATE than the Ding–Dasgupta parameterization; extends to 2^K factorial experiments, illustrated on an audit study of racial discrimination in access to lawyers.",
       "url": "https://arxiv.org/abs/2612.17635"
-    },
-    {
-      "id": "arxiv-adaptive-data-fusion-misaligned-outcomes-control-variates",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "Adaptive Data Fusion with Misaligned Outcomes Using Control Variates",
-      "category": "experimentation-causal",
-      "hook": "When the primary outcome is measured only in the target study, shared secondary outcomes from an auxiliary study can still sharpen the treatment-effect estimate via control variates, with adaptivity to limit bias.",
-      "url": "https://arxiv.org/abs/2612.17615"
     },
     {
       "id": "arxiv-geometric-signatures-compounding-error-sequential-recommendation",
@@ -34,14 +58,6 @@
       "category": "personalization-recsys",
       "hook": "Factorizes user interaction sequences for generative (semantic-ID style) recommendation.",
       "url": "https://arxiv.org/abs/2612.17611"
-    },
-    {
-      "id": "arxiv-moving-window-fdp-online-multiple-testing",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "Moving-Window FDP-Guided Adaptive Online Multiple Testing",
-      "category": "statistical-modeling",
-      "hook": "Online multiple testing with feedback that controls the false discovery proportion over the last w tests (FDP_w) and lets testing resume after thresholds go inactive — relevant to long-running alerting and experiment streams.",
-      "url": "https://arxiv.org/abs/2612.16292"
     },
     {
       "id": "arxiv-ate-bounds-outcome-dependent-instruments",
