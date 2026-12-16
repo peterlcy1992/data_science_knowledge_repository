@@ -1,23 +1,47 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
     {
-      "id": "arxiv-arl-control-meaningless-sequential-change-detection",
-      "company": "Academic (arXiv stat.ME) — Aaditya Ramdas",
-      "title": "Why ARL control (alone) can be meaningless in sequential change detection, and a fix",
-      "category": "forecasting-timeseries",
-      "hook": "Constructs a detector with ARL exactly b and worst-case detection delay two for a change that no test can distinguish from the pre-change class, and argues for supplementing ARL with stronger false-alarm guarantees — relevant to metric-monitoring and alerting calibration.",
-      "url": "https://arxiv.org/abs/2612.19498"
+      "id": "arxiv-extremal-quantile-treatment-effects-general-tails",
+      "company": "Academic (arXiv stat.ME) — Miao, Chen, Wang & Li",
+      "title": "Estimation and Inference for Extremal Quantile Treatment Effects under General Tail Conditions",
+      "category": "experimentation-causal",
+      "hook": "IPW + moment-based extreme-value-index estimators extrapolate treatment effects at extreme quantiles for heavy-, light- or short-tailed outcomes (and an endpoint effect for short tails), with asymptotic normality and feasible variance estimators — relevant to tail metrics like p99 latency or whale spend.",
+      "url": "https://arxiv.org/abs/2612.24733"
     },
     {
-      "id": "arxiv-overlap-calibration-weights-treatment-comparison",
-      "company": "Academic (arXiv stat.ME) — Jixian Wang",
-      "title": "Overlap calibration weights for optimal treatment comparison",
-      "category": "experimentation-causal",
-      "hook": "Weights subjects in both populations (rather than one to match the other) so weighted covariates balance with less weight variability — a calibration analogue of propensity-score overlap weights, with mean-squares and entropy distances.",
-      "url": "https://arxiv.org/abs/2612.22419"
+      "id": "arxiv-sera-sparse-covariate-adjustments-multiple-testing",
+      "company": "Academic (arXiv stat.AP) — Kim & Park",
+      "title": "Learning Sparse Covariate Adjustments for Fast and Interpretable Multiple Testing",
+      "category": "statistical-modeling",
+      "hook": "SERA writes each hypothesis's evidence as a function of its p-value plus a sparse covariate adjustment learned once from folded p-values, then calibrates with Selective SeqStep+ for finite-sample FDR control without refitting or sample splitting.",
+      "url": "https://arxiv.org/abs/2612.21098"
+    },
+    {
+      "id": "arxiv-feedback-granularity-sample-thresholds-average-precision",
+      "company": "Academic (arXiv cs.IR) — Luo, Nie & Ma",
+      "title": "How Feedback Granularity Shapes Sample Thresholds for Average Precision",
+      "category": "search-ranking",
+      "hook": "Theory showing two logging policies with the same expected number of positive labels can need different sample sizes for the same average-precision gain, with a phase threshold at c = 1/E[R(R-1)] in how many positives each record reveals.",
+      "url": "https://arxiv.org/abs/2612.24073"
+    },
+    {
+      "id": "arxiv-cire-recommender-systems-as-circuits",
+      "company": "Academic (arXiv cs.IR) — Attimonelli, Pomo, Di Noia & Jannach",
+      "title": "What If Recommender Systems Were Circuits?",
+      "category": "personalization-recsys",
+      "hook": "CiRe swaps the dot-product interaction head for a nonnegative squared probabilistic circuit, giving a tractable generative model trained by maximum likelihood without negative sampling and supporting probabilistic queries over user–item interactions.",
+      "url": "https://arxiv.org/abs/2612.22996"
+    },
+    {
+      "id": "arxiv-item-launch-calibration-bias-population-change",
+      "company": "Academic (arXiv stat.ME) — Jewsbury, Liao, Chen & Nydick",
+      "title": "Preventing Calibration Bias From Item Launches Under Population Change",
+      "category": "statistical-modeling",
+      "hook": "In continuous testing, launches create data missing-at-random given test date but non-ignorable for calibration that omits it; launched-item difficulty is biased by the population shift × (1 − anchor reliability) and accumulates over launches — fixed by letting the latent distribution vary across launch-bounded time blocks.",
+      "url": "https://arxiv.org/abs/2612.23215"
     },
     {
       "id": "arxiv-keep-defeating-defaults-recsys-reproducibility",
@@ -26,22 +50,6 @@
       "category": "personalization-recsys",
       "hook": "Revisits the 2019 'worrying analysis' by trying to reproduce seven recent papers from a premier recsys venue, with a three-way comparison of published numbers, original code and ported reimplementations plus a relative-error and significance-based reproducibility criterion.",
       "url": "https://arxiv.org/abs/2612.20728"
-    },
-    {
-      "id": "arxiv-ai-visibility-score-geo-brand-noise",
-      "company": "Ranqo (arXiv cs.IR)",
-      "title": "What Does an AI Visibility Score Measure? Separating the Brand from the Noise in GEO",
-      "category": "product-analytics",
-      "hook": "Pre-registered experiment: 2,016 Claude answers to 96 buyer questions (60,480 brand checks); 51.4% of variation is the brand, 29.6% brand-by-question fit, 3.0% day — with 20 questions a 20–40% brand must move ~18 points (≈31 if the question list changes) before a change is real.",
-      "url": "https://arxiv.org/abs/2612.20318"
-    },
-    {
-      "id": "arxiv-sensitivity-bayesian-causal-binary-outcomes-copula",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "Sensitivity analysis for Bayesian causal inference from randomized experiments with binary outcomes",
-      "category": "experimentation-causal",
-      "hook": "Gaussian-copula sensitivity parameter for the unidentified dependence between binary potential outcomes, giving a more stable posterior ATE than the Ding–Dasgupta parameterization; extends to 2^K factorial experiments, illustrated on an audit study of racial discrimination in access to lawyers.",
-      "url": "https://arxiv.org/abs/2612.17635"
     },
     {
       "id": "arxiv-geometric-signatures-compounding-error-sequential-recommendation",
