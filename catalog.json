@@ -1,8 +1,56 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
+    {
+      "id": "arxiv-generative-contextual-ranking-request-level-slates",
+      "company": "arXiv (cs.IR) — Liu, Hu, Jiang, Kuang, Tian, Yu et al.",
+      "title": "Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates",
+      "category": "personalization-recsys",
+      "hook": "Replaces independent per-item scoring with autoregressive, request-level slate construction that conditions each pick on items already placed (redundancy, complementarity, position), pitched as a drop-in change at any ranking stage with decoding overhead offset at serving time.",
+      "url": "https://arxiv.org/abs/2612.25623"
+    },
+    {
+      "id": "arxiv-cave-comparable-value-moe-heterogeneous-conversions",
+      "company": "arXiv (cs.IR) — Gopalakrishnan, Inan, Prakash, Arora, Kumar, Achan",
+      "title": "CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions",
+      "category": "personalization-recsys",
+      "hook": "Ranking one promo slot across unlike conversions (binary sign-ups, counts, dollar rewards): maps each label to a common conversion event and pairs it with an externally estimated value so expected-value ranking is comparable across types.",
+      "url": "https://arxiv.org/abs/2612.25649"
+    },
+    {
+      "id": "arxiv-recformer-unified-feature-interaction-sequence-modeling",
+      "company": "arXiv (cs.IR) — Jiang, Le, Zhai, Feng, Yang, Pan et al.",
+      "title": "RecFormer: Unified Feature Interaction and Sequence Modeling from Co-Scaling to Industrial Serving",
+      "category": "personalization-recsys",
+      "hook": "Encoder–decoder ranking backbone with domain-aware and target-aware sequence encoders plus compact sequence memory tokens, aimed at co-scaling dense capacity and sequence length under industrial serving budgets.",
+      "url": "https://arxiv.org/abs/2612.26106"
+    },
+    {
+      "id": "arxiv-e-processes-common-filtration-merging-p-values",
+      "company": "arXiv (stat.ME) — Tavyrikov, Goeman & de Heide",
+      "title": "E-processes in a common filtration: a dependence structure for merging p-values",
+      "category": "experimentation-causal",
+      "hook": "For anytime-valid p-values from e-processes in a common filtration, the sharp Simes correction shrinks from the harmonic number (~log K) to ~log log K (4/3 for two hypotheses) — cheaper multiplicity control for many always-valid experiment metrics.",
+      "url": "https://arxiv.org/abs/2612.26661"
+    },
+    {
+      "id": "arxiv-extreme-conditional-quantile-treatment-effects",
+      "company": "arXiv (stat.ME) — Wang, Ji & Chen",
+      "title": "Estimation of Extreme Conditional Quantile Treatment Effects",
+      "category": "experimentation-causal",
+      "hook": "IPW + kernel localisation estimates intermediate conditional quantiles, then two extrapolation routes (local extreme-value index or a causal Hill estimator) give heterogeneous treatment effects deep in heavy upper tails.",
+      "url": "https://arxiv.org/abs/2612.25722"
+    },
+    {
+      "id": "arxiv-neyman-orthogonal-kernel-tests-regression-equality",
+      "company": "arXiv (stat.ME) — Ao Sun & Paromita Dubey",
+      "title": "Neyman-Orthogonal Kernel Tests for Equality of Regression Functions with Implications for Causal Inference",
+      "category": "statistical-modeling",
+      "hook": "Tests whether two populations share a regression function under covariate shift, using orthogonal pseudo-residuals from ML nuisances embedded in an RKHS and a multiplier bootstrap — no sample splitting needed.",
+      "url": "https://arxiv.org/abs/2612.25940"
+    },
     {
       "id": "arxiv-extremal-quantile-treatment-effects-general-tails",
       "company": "Academic (arXiv stat.ME) — Miao, Chen, Wang & Li",
@@ -10,14 +58,6 @@
       "category": "experimentation-causal",
       "hook": "IPW + moment-based extreme-value-index estimators extrapolate treatment effects at extreme quantiles for heavy-, light- or short-tailed outcomes (and an endpoint effect for short tails), with asymptotic normality and feasible variance estimators — relevant to tail metrics like p99 latency or whale spend.",
       "url": "https://arxiv.org/abs/2612.24733"
-    },
-    {
-      "id": "arxiv-sera-sparse-covariate-adjustments-multiple-testing",
-      "company": "Academic (arXiv stat.AP) — Kim & Park",
-      "title": "Learning Sparse Covariate Adjustments for Fast and Interpretable Multiple Testing",
-      "category": "statistical-modeling",
-      "hook": "SERA writes each hypothesis's evidence as a function of its p-value plus a sparse covariate adjustment learned once from folded p-values, then calibrates with Selective SeqStep+ for finite-sample FDR control without refitting or sample splitting.",
-      "url": "https://arxiv.org/abs/2612.21098"
     },
     {
       "id": "arxiv-feedback-granularity-sample-thresholds-average-precision",
@@ -98,14 +138,6 @@
       "category": "search-ranking",
       "hook": "Unifies a BERT keyword-search pipeline and an LLM-based natural-language music assistant into one query-understanding model, tackling asymmetric labels, cross-source noise, and the gap between semantic plausibility and retrieval utility.",
       "url": "https://arxiv.org/abs/2612.16518"
-    },
-    {
-      "id": "arxiv-perturbed-cross-validation-short-panel-policy-evaluation",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "Adaptive Ensemble Learning for Short-Panel Policy Evaluation: Evidence from Soda Taxes",
-      "category": "experimentation-causal",
-      "hook": "Perturbed cross-validation (PCV) weights competing comparison-group estimators by how often each wins under mean-preserving outcome perturbations, for when a few pre-treatment years are too few for ordinary CV. Applied to San Francisco's 2018 soda tax: no detectable effect on adult obesity.",
-      "url": "https://arxiv.org/abs/2612.14175"
     },
     {
       "id": "arxiv-instrument-selection-under-heterogeneity",
@@ -194,14 +226,6 @@
       "category": "statistical-modeling",
       "hook": "Matching margins is not enough: an audit protocol (response codes, reassignment among comparable respondents, known-item baselines, output diversity) applied to CEP 91 and the 2024 GSS with three LLMs.",
       "url": "https://arxiv.org/abs/2612.09959"
-    },
-    {
-      "id": "arxiv-efficient-did-multiple-periods-right-censoring",
-      "company": "Academic (arXiv stat.ME / econ.EM)",
-      "title": "Semiparametrically Efficient Difference-in-Differences Estimation with Multiple Time Points under Right Censoring",
-      "category": "experimentation-causal",
-      "hook": "Extends Callaway–Sant'Anna-style multi-period/staggered DiD to right-censored panels under sequential missingness at random, with efficient influence functions and valid inference.",
-      "url": "https://arxiv.org/abs/2612.07557"
     },
     {
       "id": "arxiv-scenario-based-comparison-multivariate-forecasting-methods",
