@@ -1,8 +1,48 @@
 {
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
+    {
+      "id": "arxiv-permutation-spec-tests-heteroscedasticity-sign-flip",
+      "company": "arXiv (stat.ME / econ.EM) — Molnár & Madari",
+      "title": "The size of permutation-calibrated specification tests under heteroscedasticity, and a sign-flip remedy",
+      "category": "statistical-modeling",
+      "hook": "Gives the closed-form limiting size of residual-permutation calibration for split-sample and spline-sieve specification tests under heteroscedasticity (over-rejection driven by how test features covary with the conditional variance) and shows random sign flips restore asymptotic validity without a variance model.",
+      "url": "https://arxiv.org/abs/2612.29139"
+    },
+    {
+      "id": "arxiv-deep-debiased-ml-practical-guide",
+      "company": "arXiv (econ.EM) — Chernozhukov & Shi",
+      "title": "Deep Debiased Machine Learning: Practical Guide and Empirical Applications",
+      "category": "experimentation-causal",
+      "hook": "Companion guide turning higher-order (third-order U-statistic, DDML-U3) debiasing for smooth nonlinear functionals such as treatment-effect dispersion into linear-time algorithms with jackknife standard errors and bias-bound sensitivity intervals, evaluated on four microeconometric datasets.",
+      "url": "https://arxiv.org/abs/2612.28545"
+    },
+    {
+      "id": "arxiv-included-variable-bias-mismeasured-confounders",
+      "company": "arXiv (econ.EM) — Yingyao Hu & Matthew Shum",
+      "title": "Diagnosing Included Variable Bias from Mismeasured Confounders",
+      "category": "experimentation-causal",
+      "hook": "When a binary confounder is proxied by a classifier prediction, including the proxy can flip the sign or enlarge the bias if proxy error correlates with treatment; proposes a test of that correlation needing no validation data, using three proxies and eigendecomposition within treatment cells.",
+      "url": "https://arxiv.org/abs/2612.27788"
+    },
+    {
+      "id": "arxiv-generalized-regression-discontinuity-extrapolation",
+      "company": "arXiv (econ.EM) — Hsu, Lee, Shen & Ura",
+      "title": "Generalized Regression Discontinuity Extrapolation",
+      "category": "experimentation-causal",
+      "hook": "Semi-parametric identification of RD effects away from the cutoff under weaker assumptions, reducing to classic RD as extrapolation shrinks; re-analysis of academic probation finds the dropout effect grows as GPA falls further below the cutoff.",
+      "url": "https://arxiv.org/abs/2612.25877"
+    },
+    {
+      "id": "arxiv-finite-sample-inference-pass-at-k-differences",
+      "company": "arXiv (stat.ML) — Yen-hsuan Tseng",
+      "title": "Finite-Sample Inference for Pass@k Differences on Fixed Language Model Benchmarks",
+      "category": "llm-genai",
+      "hook": "Finite-sample confidence intervals for the difference in pass@k between two LLMs on a fixed question set for every k up to R attempts, using only success counts; unbiased variance exists exactly when 2k ≤ R, with bounds beyond that; illustrated on 1,060 maths questions × 128 attempts.",
+      "url": "https://arxiv.org/abs/2612.28138"
+    },
     {
       "id": "arxiv-generative-contextual-ranking-request-level-slates",
       "company": "arXiv (cs.IR) — Liu, Hu, Jiang, Kuang, Tian, Yu et al.",
@@ -26,14 +66,6 @@
       "category": "personalization-recsys",
       "hook": "Encoder–decoder ranking backbone with domain-aware and target-aware sequence encoders plus compact sequence memory tokens, aimed at co-scaling dense capacity and sequence length under industrial serving budgets.",
       "url": "https://arxiv.org/abs/2612.26106"
-    },
-    {
-      "id": "arxiv-e-processes-common-filtration-merging-p-values",
-      "company": "arXiv (stat.ME) — Tavyrikov, Goeman & de Heide",
-      "title": "E-processes in a common filtration: a dependence structure for merging p-values",
-      "category": "experimentation-causal",
-      "hook": "For anytime-valid p-values from e-processes in a common filtration, the sharp Simes correction shrinks from the harmonic number (~log K) to ~log log K (4/3 for two hypotheses) — cheaper multiplicity control for many always-valid experiment metrics.",
-      "url": "https://arxiv.org/abs/2612.26661"
     },
     {
       "id": "arxiv-extreme-conditional-quantile-treatment-effects",
@@ -74,14 +106,6 @@
       "category": "personalization-recsys",
       "hook": "CiRe swaps the dot-product interaction head for a nonnegative squared probabilistic circuit, giving a tractable generative model trained by maximum likelihood without negative sampling and supporting probabilistic queries over user–item interactions.",
       "url": "https://arxiv.org/abs/2612.22996"
-    },
-    {
-      "id": "arxiv-item-launch-calibration-bias-population-change",
-      "company": "Academic (arXiv stat.ME) — Jewsbury, Liao, Chen & Nydick",
-      "title": "Preventing Calibration Bias From Item Launches Under Population Change",
-      "category": "statistical-modeling",
-      "hook": "In continuous testing, launches create data missing-at-random given test date but non-ignorable for calibration that omits it; launched-item difficulty is biased by the population shift × (1 − anchor reliability) and accumulates over launches — fixed by letting the latent distribution vary across launch-bounded time blocks.",
-      "url": "https://arxiv.org/abs/2612.23215"
     },
     {
       "id": "arxiv-keep-defeating-defaults-recsys-reproducibility",
