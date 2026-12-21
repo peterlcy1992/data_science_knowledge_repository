@@ -1,8 +1,56 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
+    {
+      "id": "arxiv-experimental-selection-correction-design-secondary-outcomes",
+      "company": "arXiv (stat.ME / econ.EM) — Chen, Wang, Qiao & Li",
+      "title": "Designing Experimental Selection Correction with Multiple Secondary Outcomes",
+      "category": "experimentation-causal",
+      "hook": "Experimental selection correction uses an experiment that measures only secondary outcomes to de-bias an observational estimate of the primary ATE; this paper jointly optimises which secondary outcomes to measure and the treatment-assignment rule under a budget, characterising the oracle design that minimises the semiparametric efficiency bound.",
+      "url": "https://arxiv.org/abs/2612.29981"
+    },
+    {
+      "id": "arxiv-online-boundary-fdr-control-block",
+      "company": "arXiv (stat.ME) — Zhang, Zhang, Zou & Ren",
+      "title": "Online generalized boundary false discovery rate control under arbitrary dependence",
+      "category": "statistical-modeling",
+      "hook": "Introduces the online k-boundary FDR (probability that the k least significant discoveries are all false) and BLOCK, a closed-testing procedure that controls it along a stream under arbitrary dependence and at data-dependent stopping times.",
+      "url": "https://arxiv.org/abs/2612.28908"
+    },
+    {
+      "id": "arxiv-permutation-tests-compatibility",
+      "company": "arXiv (econ.EM) — Bugni, Canay & Kim",
+      "title": "Permutation Tests for Compatibility",
+      "category": "statistical-modeling",
+      "hook": "Shows the standard two-sample permutation test controls size in finite samples for 'compatibility' nulls that do not imply the randomization hypothesis, with an optimal-transport construction of valid test statistics.",
+      "url": "https://arxiv.org/abs/2612.27481"
+    },
+    {
+      "id": "arxiv-description-worth-million-clicks",
+      "company": "arXiv (cs.IR) — Cruz, Bjerre-Nielsen, Kleinberg & Abebe",
+      "title": "A Description is Worth a Million Clicks",
+      "category": "personalization-recsys",
+      "hook": "On six Amazon and Goodreads datasets, a zero-shot LLM given only item descriptions and users' past reviews is competitive with collaborative filtering trained on about one million interactions; the authors distil text into interpretable item characteristics to probe why.",
+      "url": "https://arxiv.org/abs/2612.27582"
+    },
+    {
+      "id": "arxiv-rag-components-not-independently-rankable",
+      "company": "arXiv (cs.IR) — Vijaya Kumar et al.",
+      "title": "RAG Components Are Not Independently Rankable",
+      "category": "llm-genai",
+      "hook": "A full-factorial evaluation of chunking, retrieval, fusion and reranking across five benchmarks finds strong interactions (a chunker's effect depends on the retriever; BM25 fusion flips sign by domain), with reranking the only intervention that helps across upstream configurations.",
+      "url": "https://arxiv.org/abs/2612.27580"
+    },
+    {
+      "id": "arxiv-llm2vm-distilling-llm-recommenders-value-models",
+      "company": "arXiv (cs.IR) — Wang, Yang, Hu, Huang et al.",
+      "title": "LLM2VM: Constrained Distillation of LLM Recommenders into Value Models",
+      "category": "personalization-recsys",
+      "hook": "Trains an LLM recommender teacher (SFT then RL) and distils its holistic ranking judgments into the lightweight multi-objective value model that industrial rankers use to combine dozens of predictions, which the authors note is often a hand-tuned formula re-calibrated manually as behaviour drifts.",
+      "url": "https://arxiv.org/abs/2612.30726"
+    },
     {
       "id": "arxiv-permutation-spec-tests-heteroscedasticity-sign-flip",
       "company": "arXiv (stat.ME / econ.EM) — Molnár & Madari",
@@ -10,22 +58,6 @@
       "category": "statistical-modeling",
       "hook": "Gives the closed-form limiting size of residual-permutation calibration for split-sample and spline-sieve specification tests under heteroscedasticity (over-rejection driven by how test features covary with the conditional variance) and shows random sign flips restore asymptotic validity without a variance model.",
       "url": "https://arxiv.org/abs/2612.29139"
-    },
-    {
-      "id": "arxiv-deep-debiased-ml-practical-guide",
-      "company": "arXiv (econ.EM) — Chernozhukov & Shi",
-      "title": "Deep Debiased Machine Learning: Practical Guide and Empirical Applications",
-      "category": "experimentation-causal",
-      "hook": "Companion guide turning higher-order (third-order U-statistic, DDML-U3) debiasing for smooth nonlinear functionals such as treatment-effect dispersion into linear-time algorithms with jackknife standard errors and bias-bound sensitivity intervals, evaluated on four microeconometric datasets.",
-      "url": "https://arxiv.org/abs/2612.28545"
-    },
-    {
-      "id": "arxiv-included-variable-bias-mismeasured-confounders",
-      "company": "arXiv (econ.EM) — Yingyao Hu & Matthew Shum",
-      "title": "Diagnosing Included Variable Bias from Mismeasured Confounders",
-      "category": "experimentation-causal",
-      "hook": "When a binary confounder is proxied by a classifier prediction, including the proxy can flip the sign or enlarge the bias if proxy error correlates with treatment; proposes a test of that correlation needing no validation data, using three proxies and eigendecomposition within treatment cells.",
-      "url": "https://arxiv.org/abs/2612.27788"
     },
     {
       "id": "arxiv-generalized-regression-discontinuity-extrapolation",
@@ -170,14 +202,6 @@
       "category": "experimentation-causal",
       "hook": "Shows plurality-vote and Lasso instrument-selection methods can fail to recover positively weighted averages of causal effects under heterogeneous effects, even with a strict majority of valid, monotone instruments.",
       "url": "https://arxiv.org/abs/2612.14104"
-    },
-    {
-      "id": "arxiv-ltv-gpt-any-horizon-lifetime-value",
-      "company": "Alibaba Taobao & Tmall / MBZUAI (arXiv cs.IR)",
-      "title": "LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction",
-      "category": "product-analytics",
-      "hook": "Generates the daily value trajectory autoregressively so one model gives cumulative LTV at any horizon, tackling value-bin discretisation loss, exposure bias and zero-inflated long-tailed value (WSDM '27).",
-      "url": "https://arxiv.org/abs/2612.11153"
     },
     {
       "id": "arxiv-objective-vs-subjective-content-understanding-short-video",
