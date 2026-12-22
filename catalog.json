@@ -1,8 +1,72 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
+    {
+      "id": "booking-top-challenges-online-experimentation-2026",
+      "company": "Booking.com conference — Stotz, Müller et al.",
+      "title": "Top Challenges in Online Experimentation: Insights from the 2026 Booking.com Experimentation Conference",
+      "category": "experimentation-causal",
+      "hook": "Cross-company synthesis of nine hard topics in mature experimentation (culture, long-term effects, OEC, experiment ROI, AI in experimentation…), from a 31-person survey and conference sessions with 151 attendees; reviewed by Statsig on 15 Dec 2026 (statsig.com/blog/review-top-challenges-2026).",
+      "url": "https://www.researchgate.net/publication/418210679_Top_Challenges_in_Online_Experimentation_Insights_from_the_2026_Bookingcom_Experimentation_Conference"
+    },
+    {
+      "id": "arxiv-hierarchical-models-panel-time-series-noise-corrected-diagnostic",
+      "company": "arXiv (stat.ME) — Kuskova, Zaytsev & Coppedge",
+      "title": "When Do Hierarchical Models Work in Panel Time Series? A Noise-Corrected Diagnostic and Validation Benchmark",
+      "category": "forecasting-timeseries",
+      "hook": "Usual heterogeneity indices confuse real coefficient variation with estimation noise in short series; a noise-corrected diagnostic and a signal-to-noise statistic predict when hierarchical modelling beats pooling (AUC 0.90).",
+      "url": "https://arxiv.org/abs/2612.32827"
+    },
+    {
+      "id": "arxiv-ai-generated-regressors-twfe-panels-validation",
+      "company": "arXiv (econ.EM) — Gao, Mao & Yan",
+      "title": "AI-Generated Regressors in Two-Way Fixed Effects Panels: Validation-Based Estimation and Inference",
+      "category": "experimentation-causal",
+      "hook": "Validates LLM-built regressors on random two-unit-by-two-date rectangles and uses the AI proxy as a control variate; in U.S. stock returns, the predictability of AI-measured news sentiment disappears after validation.",
+      "url": "https://arxiv.org/abs/2612.33933"
+    },
+    {
+      "id": "arxiv-staggered-did-summaries-aggregation-binning-composition",
+      "company": "arXiv (econ.EM) — Bhowal",
+      "title": "What Staggered Difference-in-Differences Summaries Estimate: Aggregation, Binning, and Composition",
+      "category": "experimentation-causal",
+      "hook": "Splits each step of an event-study path exactly into dynamics and composition (a path can move although no effect changes), and shows how bins imposed inside the regression leak into other cohorts.",
+      "url": "https://arxiv.org/abs/2612.31780"
+    },
+    {
+      "id": "arxiv-tipping-fractions-regression-conclusions",
+      "company": "arXiv (econ.EM / stat.ME) — Konrad & Kuschnig",
+      "title": "Tipping Fractions for Regression Conclusions",
+      "category": "statistical-modeling",
+      "hook": "Inference for the smallest population share whose selective loss would overturn a regression conclusion; in Mindspark, excluding 31 of 535 students at least halves the estimated math gain.",
+      "url": "https://arxiv.org/abs/2612.31775"
+    },
+    {
+      "id": "arxiv-post-deployment-causal-monitoring-healthcare-ai",
+      "company": "arXiv (stat.AP) — Shi, Feng, Xia et al.",
+      "title": "Post-Deployment Causal Monitoring of Healthcare AI",
+      "category": "experimentation-causal",
+      "hook": "Proximal causal inference with per-clinician synthetic controls for staggered AI rollouts with no lasting untreated group; ambient AI scribes at Michigan Medicine cut an estimated 51 seconds of EHR time per visit.",
+      "url": "https://arxiv.org/abs/2612.32890"
+    },
+    {
+      "id": "arxiv-pending-historical-labels-search-onset-feed",
+      "company": "arXiv (cs.IR) — Jiandong Ding",
+      "title": "When Historical Labels Are Still Pending: Auditing Search-Onset Prediction at Feed Impressions",
+      "category": "search-ranking",
+      "hook": "A label-timing leakage audit: withholding historical labels until their outcomes resolve drops a neural point-process model from 0.571 to 0.252 mean AP and reverses its ranking against a timing baseline.",
+      "url": "https://arxiv.org/abs/2612.33828"
+    },
+    {
+      "id": "arxiv-beat-it-then-like-it-ratings-completion-bias",
+      "company": "arXiv (cs.IR) — Chen, Cheng & Gao",
+      "title": "Beat It, Then Like It: What Online Ratings Tell Users Who Might Fail",
+      "category": "product-analytics",
+      "hook": "In 290.3M Super Mario Maker 2 plays, average ratings mix how much finishers like a level with how many finish; conditioning like rates on predicted completion removes this composition bias.",
+      "url": "https://arxiv.org/abs/2612.33965"
+    },
     {
       "id": "arxiv-experimental-selection-correction-design-secondary-outcomes",
       "company": "arXiv (stat.ME / econ.EM) — Chen, Wang, Qiao & Li",
@@ -308,14 +372,6 @@
       "url": "https://arxiv.org/abs/2612.05030"
     },
     {
-      "id": "arxiv-online-active-testing-unbiased-risk-streams",
-      "company": "Academic (arXiv stat.ML)",
-      "title": "Online Active Testing: Adaptive Importance Sampling for Unbiased Risk Estimation in Data Streams",
-      "category": "statistical-modeling",
-      "hook": "Unbiased online estimation of a deployed model's risk under a labelling budget, deciding immediately whether to label each streaming point via adaptive importance sampling.",
-      "url": "https://arxiv.org/abs/2612.05567"
-    },
-    {
       "id": "arxiv-directed-upstream-learning-frozen-recommenders",
       "company": "Academic (arXiv cs.IR)",
       "title": "Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders",
@@ -458,14 +514,6 @@
       "category": "search-ranking",
       "hook": "A unified generative sequence-to-structure framework for the separately optimised query-understanding subtasks for multilingual e-commerce search.",
       "url": "https://arxiv.org/abs/2611.33653"
-    },
-    {
-      "id": "arxiv-within-task-hazards-ai-agents-repeated-runs",
-      "company": "Academic (arXiv stat.ME)",
-      "title": "Within-task hazards of AI agents: unidentified by time-horizon curves, identified by repeated runs",
-      "category": "statistical-modeling",
-      "hook": "Shows agent time-horizon curves cannot reveal whether failure hazard declines within a task (frailty mixtures fit any Weibull shape k ≥ β); repeated runs of the same task restore identification. On METR's run-level data no model's 95% interval for 1/k lies entirely above one.",
-      "url": "https://arxiv.org/abs/2611.32415"
     },
     {
       "id": "arxiv-lazunirec-unified-retrieval-ranking-multi-scenario",
