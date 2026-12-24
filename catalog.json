@@ -1,15 +1,47 @@
 {
   "version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
     {
-      "id": "arxiv-reliability-horizon-forecast-recalibration",
-      "company": "arXiv (stat.AP) — Adarsh Agrawal",
-      "title": "The Reliability Horizon: A Temporal Stress Test for Forecast Recalibration",
-      "category": "forecasting-timeseries",
-      "hook": "A recalibration gain must survive lead-time, utility and later-time checks before deployment; on prediction markets Kalshi's recalibration passed, while small gains for nine LLM forecasters did not.",
-      "url": "https://arxiv.org/abs/2612.37000"
+      "id": "arxiv-which-observations-should-ai-label-optimal-query",
+      "company": "arXiv (stat.ME) — Shan, Dai & Zhao",
+      "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference",
+      "category": "statistical-modeling",
+      "hook": "Derives which unlabelled units to send to an AI labeller under a budget; querying a small fraction usually recovers most of the efficiency gain from labelling everything.",
+      "url": "https://arxiv.org/abs/2612.39758"
+    },
+    {
+      "id": "arxiv-nuisance-parameter-uncertainty-double-machine-learning",
+      "company": "arXiv (stat.ME) — Wu, Miles & Antonelli",
+      "title": "Accounting for nuisance parameter uncertainty in two-stage, doubly robust, and double machine learning estimation",
+      "category": "experimentation-causal",
+      "hook": "Cross-fitting only partially accounts for the noise in ML nuisance models, so standard intervals can be too narrow or too wide; proposes a variance estimator that includes that noise.",
+      "url": "https://arxiv.org/abs/2612.39181"
+    },
+    {
+      "id": "arxiv-random-forest-max-selection-bias-feature-importance",
+      "company": "arXiv (stat.ML) — Durst, Fröhlich & Behr",
+      "title": "When Independent Noise Outranks Correlated Signal: Max-Selection Bias in Random Forests",
+      "category": "statistical-modeling",
+      "hook": "Correlated features compete for the same splits, so independent noise can rank above real signal in impurity, permutation and TreeSHAP importance at low signal-to-noise.",
+      "url": "https://arxiv.org/abs/2612.38959"
+    },
+    {
+      "id": "arxiv-robust-causal-predict-then-optimize-impressions",
+      "company": "arXiv (cs.LG) — Gopalakrishnan et al.",
+      "title": "Robust Causal Predict-Then-Optimize: Linking Short-Term and Long-Term Metrics in E-Commerce for Cost-Aware Impression Allocation",
+      "category": "experimentation-causal",
+      "hook": "Allocates impressions with doubly robust dose-response curves from short-term usage to long-term value; on a semi-synthetic benchmark it raised long-term GMV uplift 54% over maximizing engagement.",
+      "url": "https://arxiv.org/abs/2612.38114"
+    },
+    {
+      "id": "arxiv-hidden-cost-own-answer-defence-rag",
+      "company": "arXiv (cs.CL) — Butt & Iqbal",
+      "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+      "category": "llm-genai",
+      "hook": "Putting the model's own answer in the prompt protects known questions from poisoned passages but lowers accuracy on unknown ones by up to 0.16; averages over all questions dilute the harm.",
+      "url": "https://arxiv.org/abs/2612.39682"
     },
     {
       "id": "arxiv-utility-based-multiple-testing-framework",
@@ -76,28 +108,12 @@
       "url": "https://www.researchgate.net/publication/418210679_Top_Challenges_in_Online_Experimentation_Insights_from_the_2026_Bookingcom_Experimentation_Conference"
     },
     {
-      "id": "arxiv-hierarchical-models-panel-time-series-noise-corrected-diagnostic",
-      "company": "arXiv (stat.ME) — Kuskova, Zaytsev & Coppedge",
-      "title": "When Do Hierarchical Models Work in Panel Time Series? A Noise-Corrected Diagnostic and Validation Benchmark",
-      "category": "forecasting-timeseries",
-      "hook": "Usual heterogeneity indices confuse real coefficient variation with estimation noise in short series; a noise-corrected diagnostic and a signal-to-noise statistic predict when hierarchical modelling beats pooling (AUC 0.90).",
-      "url": "https://arxiv.org/abs/2612.32827"
-    },
-    {
       "id": "arxiv-ai-generated-regressors-twfe-panels-validation",
       "company": "arXiv (econ.EM) — Gao, Mao & Yan",
       "title": "AI-Generated Regressors in Two-Way Fixed Effects Panels: Validation-Based Estimation and Inference",
       "category": "experimentation-causal",
       "hook": "Validates LLM-built regressors on random two-unit-by-two-date rectangles and uses the AI proxy as a control variate; in U.S. stock returns, the predictability of AI-measured news sentiment disappears after validation.",
       "url": "https://arxiv.org/abs/2612.33933"
-    },
-    {
-      "id": "arxiv-staggered-did-summaries-aggregation-binning-composition",
-      "company": "arXiv (econ.EM) — Bhowal",
-      "title": "What Staggered Difference-in-Differences Summaries Estimate: Aggregation, Binning, and Composition",
-      "category": "experimentation-causal",
-      "hook": "Splits each step of an event-study path exactly into dynamics and composition (a path can move although no effect changes), and shows how bins imposed inside the regression leak into other cohorts.",
-      "url": "https://arxiv.org/abs/2612.31780"
     },
     {
       "id": "arxiv-pending-historical-labels-search-onset-feed",
