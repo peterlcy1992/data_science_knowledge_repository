@@ -1,8 +1,56 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
+    {
+      "id": "arxiv-how-many-observations-confidence-interval",
+      "company": "arXiv (math.ST / stat.ME) — Even He",
+      "title": "How many observations does a confidence interval need?",
+      "category": "statistical-modeling",
+      "hook": "One breakdown-point quantity sets the minimum sample size for a valid bounded interval; for kurtosis up to nine, Student's interval can be made valid at 95% only from 32 observations.",
+      "url": "https://arxiv.org/abs/2612.40279"
+    },
+    {
+      "id": "arxiv-text-assisted-conformal-causal-inference-missing-outcomes",
+      "company": "arXiv (stat.ME) — Lyu, Liu, Li & Wang",
+      "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
+      "category": "experimentation-causal",
+      "hook": "Uses free-text baseline answers, via embeddings or LLM predictions, to tighten individual treatment-effect intervals when some outcomes are missing.",
+      "url": "https://arxiv.org/abs/2612.41200"
+    },
+    {
+      "id": "arxiv-testing-high-dimensional-forecasts-autoregressive-benchmarks",
+      "company": "arXiv (econ.EM) — Hasan Fallahgoul",
+      "title": "Testing High-Dimensional Forecasts against Autoregressive Benchmarks",
+      "category": "forecasting-timeseries",
+      "hook": "Standard out-of-sample tests can credit a big model for its own estimation noise when the benchmark uses lags of the target; proposes a corrected encompassing test.",
+      "url": "https://arxiv.org/abs/2612.38230"
+    },
+    {
+      "id": "arxiv-leave-one-out-testing-by-betting",
+      "company": "arXiv (stat.ME) — Francesco Orabona",
+      "title": "Leave-One-Out Testing by Betting",
+      "category": "statistical-modeling",
+      "hook": "A betting-based test with exact size for bounded means; its interval was narrower than three alternatives in all 63 simulated settings.",
+      "url": "https://arxiv.org/abs/2612.40567"
+    },
+    {
+      "id": "arxiv-research-agents-feed-doubts-belief-framing",
+      "company": "arXiv (cs.IR) — Vohra & Xu",
+      "title": "Research Agents Feed Doubts, Not Beliefs: Auditing Belief Framing in Live-Web Search",
+      "category": "llm-genai",
+      "hook": "Telling a research agent you doubt a health claim shifts its conclusion toward rejection; telling it you believe the claim changes little.",
+      "url": "https://arxiv.org/abs/2612.40519"
+    },
+    {
+      "id": "arxiv-care-adaptive-calibration-reliable-recommendations",
+      "company": "arXiv (cs.IR) — Bisht, Huo, Gong & Xu",
+      "title": "Adaptive Calibration for Reliable Recommendations",
+      "category": "personalization-recsys",
+      "hook": "Wraps any recommender to output variable-size sets with utility guarantees, recalibrating when user behaviour shifts.",
+      "url": "https://arxiv.org/abs/2612.38501"
+    },
     {
       "id": "arxiv-which-observations-should-ai-label-optimal-query",
       "company": "arXiv (stat.ME) — Shan, Dai & Zhao",
@@ -18,22 +66,6 @@
       "category": "experimentation-causal",
       "hook": "Cross-fitting only partially accounts for the noise in ML nuisance models, so standard intervals can be too narrow or too wide; proposes a variance estimator that includes that noise.",
       "url": "https://arxiv.org/abs/2612.39181"
-    },
-    {
-      "id": "arxiv-random-forest-max-selection-bias-feature-importance",
-      "company": "arXiv (stat.ML) — Durst, Fröhlich & Behr",
-      "title": "When Independent Noise Outranks Correlated Signal: Max-Selection Bias in Random Forests",
-      "category": "statistical-modeling",
-      "hook": "Correlated features compete for the same splits, so independent noise can rank above real signal in impurity, permutation and TreeSHAP importance at low signal-to-noise.",
-      "url": "https://arxiv.org/abs/2612.38959"
-    },
-    {
-      "id": "arxiv-robust-causal-predict-then-optimize-impressions",
-      "company": "arXiv (cs.LG) — Gopalakrishnan et al.",
-      "title": "Robust Causal Predict-Then-Optimize: Linking Short-Term and Long-Term Metrics in E-Commerce for Cost-Aware Impression Allocation",
-      "category": "experimentation-causal",
-      "hook": "Allocates impressions with doubly robust dose-response curves from short-term usage to long-term value; on a semi-synthetic benchmark it raised long-term GMV uplift 54% over maximizing engagement.",
-      "url": "https://arxiv.org/abs/2612.38114"
     },
     {
       "id": "arxiv-hidden-cost-own-answer-defence-rag",
