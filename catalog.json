@@ -1,8 +1,72 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
+    {
+      "id": "statsig-running-faster-tests-part-3-shift-your-targets",
+      "company": "Statsig",
+      "title": "Running faster tests: Shift your targets (Part 3)",
+      "category": "experimentation-causal",
+      "hook": "Third part of Statsig's series on shortening experiments, this time by changing who is targeted and the unit of randomization.",
+      "url": "https://www.statsig.com/blog/running-faster-tests-part-3"
+    },
+    {
+      "id": "arxiv-optimal-spend-perturbation-campaign-budget",
+      "company": "arXiv (stat.ML) — Yang, Kwon & Kim",
+      "title": "Optimal Spend Perturbation for Campaign Budget Allocation",
+      "category": "experimentation-causal",
+      "hook": "Sets how much to randomize ad spend by weighing the short-term cost of exploring against the estimation error it removes; tested in simulation.",
+      "url": "https://arxiv.org/abs/2612.38547"
+    },
+    {
+      "id": "arxiv-how-much-lost-conditioning-number-of-events",
+      "company": "arXiv (stat.ME) — He & Yan",
+      "title": "How much is lost by conditioning on the number of events?",
+      "category": "statistical-modeling",
+      "hook": "Bounds the information lost by Fisher's exact test, McNemar's test and conditional logistic regression: at most the largest risk in the stratum.",
+      "url": "https://arxiv.org/abs/2612.40759"
+    },
+    {
+      "id": "arxiv-any-one-robust-treatment-effect-higher-order-orthogonality",
+      "company": "arXiv (econ.EM) — Rivka Lipkovitz",
+      "title": "Any-One Robust Treatment Effect Estimation with Higher-Order Neyman Orthogonality",
+      "category": "experimentation-causal",
+      "hook": "A DiD and triple-difference estimator that is consistent if any one of its component models is right.",
+      "url": "https://arxiv.org/abs/2612.31778"
+    },
+    {
+      "id": "arxiv-hierarchical-conditional-flow-matching-forecasting",
+      "company": "arXiv (stat.ME) — della Maggiora, Bucagu et al.",
+      "title": "Probabilistic End-to-End Hierarchical Forecasting with Conditional Flow Matching",
+      "category": "forecasting-timeseries",
+      "hook": "Generates forecast samples that add up across a hierarchy; lowest mean error score on four of six public benchmarks.",
+      "url": "https://arxiv.org/abs/2612.35874"
+    },
+    {
+      "id": "arxiv-context-in-periods-not-steps-zero-shot-energy-forecasting",
+      "company": "arXiv (stat.AP) — Khandaker, Yousuf & Ahmed",
+      "title": "Context in Periods, Not Steps: Training-Free Detrending for Zero-Shot Foundation Models in Solar and Load Forecasting",
+      "category": "forecasting-timeseries",
+      "hook": "Zero-shot forecast error depends on how many cycles the context covers; simple detrending cuts short-context three-hour error by 27-46%.",
+      "url": "https://arxiv.org/abs/2612.37067"
+    },
+    {
+      "id": "arxiv-agent-benchmark-progress-certifiable",
+      "company": "arXiv (stat.ML) — Ayan Chatterjee",
+      "title": "How Much of Agent-Benchmark Progress Is Certifiable?",
+      "category": "llm-genai",
+      "hook": "Charges benchmark gains for the selection behind them and asks which survive on new tasks and in new environments.",
+      "url": "https://arxiv.org/abs/2612.36344"
+    },
+    {
+      "id": "arxiv-auditing-judge-biases-decision-models",
+      "company": "arXiv (cs.CL) — Deng, Xu & Zhao",
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "category": "llm-genai",
+      "hook": "Audits 20 decision models for seven biases; an authority backing the wrong option cuts accuracy on financial questions from 79% to 53%.",
+      "url": "https://arxiv.org/abs/2612.41429"
+    },
     {
       "id": "arxiv-how-many-observations-confidence-interval",
       "company": "arXiv (math.ST / stat.ME) — Even He",
@@ -50,14 +114,6 @@
       "category": "personalization-recsys",
       "hook": "Wraps any recommender to output variable-size sets with utility guarantees, recalibrating when user behaviour shifts.",
       "url": "https://arxiv.org/abs/2612.38501"
-    },
-    {
-      "id": "arxiv-which-observations-should-ai-label-optimal-query",
-      "company": "arXiv (stat.ME) — Shan, Dai & Zhao",
-      "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference",
-      "category": "statistical-modeling",
-      "hook": "Derives which unlabelled units to send to an AI labeller under a budget; querying a small fraction usually recovers most of the efficiency gain from labelling everything.",
-      "url": "https://arxiv.org/abs/2612.39758"
     },
     {
       "id": "arxiv-nuisance-parameter-uncertainty-double-machine-learning",
@@ -178,14 +234,6 @@
       "category": "statistical-modeling",
       "hook": "Shows the standard two-sample permutation test controls size in finite samples for 'compatibility' nulls that do not imply the randomization hypothesis, with an optimal-transport construction of valid test statistics.",
       "url": "https://arxiv.org/abs/2612.27481"
-    },
-    {
-      "id": "arxiv-description-worth-million-clicks",
-      "company": "arXiv (cs.IR) — Cruz, Bjerre-Nielsen, Kleinberg & Abebe",
-      "title": "A Description is Worth a Million Clicks",
-      "category": "personalization-recsys",
-      "hook": "On six Amazon and Goodreads datasets, a zero-shot LLM given only item descriptions and users' past reviews is competitive with collaborative filtering trained on about one million interactions; the authors distil text into interpretable item characteristics to probe why.",
-      "url": "https://arxiv.org/abs/2612.27582"
     },
     {
       "id": "arxiv-rag-components-not-independently-rankable",
