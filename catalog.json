@@ -1,15 +1,63 @@
 {
   "version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
     {
-      "id": "statsig-running-faster-tests-part-3-shift-your-targets",
-      "company": "Statsig",
-      "title": "Running faster tests: Shift your targets (Part 3)",
+      "id": "arxiv-judge-agreement-decision-boundary",
+      "company": "arXiv (cs.CL) — Balaji & Bruce",
+      "title": "Agreement Where It Counts: LLM Judge Validity at the Decision Boundary",
+      "category": "llm-genai",
+      "hook": "Overall agreement between AI judges and people hides a drop on close calls: 47–51 points on MT-Bench and 12–15 on HelpSteer2.",
+      "url": "https://arxiv.org/abs/2612.43286"
+    },
+    {
+      "id": "arxiv-one-more-fit-cross-validated-model-comparison",
+      "company": "arXiv (cs.LG) — Luo, Cheng, Cremers & Meng",
+      "title": "One More Fit Can Eliminate Variance Overestimation in Cross-Validated Model Comparison",
+      "category": "statistical-modeling",
+      "hook": "Adds one overlapping fit per model so that intervals for \"model A beats model B\" under cross-validation are neither too narrow nor needlessly wide.",
+      "url": "https://arxiv.org/abs/2612.43100"
+    },
+    {
+      "id": "arxiv-faster-nested-cross-validation",
+      "company": "arXiv (stat.ML) — Schuler & Hines",
+      "title": "Faster Nested Cross-Validation",
+      "category": "statistical-modeling",
+      "hook": "Reusing the same folds for the inner and outer loops halves the number of model fits, with a usually small statistical cost.",
+      "url": "https://arxiv.org/abs/2612.41602"
+    },
+    {
+      "id": "arxiv-credible-att-staggered-did",
+      "company": "arXiv (econ.EM) — Parush Arora",
+      "title": "A Credible ATT for Staggered Difference-in-Differences",
       "category": "experimentation-causal",
-      "hook": "Third part of Statsig's series on shortening experiments, this time by changing who is targeted and the unit of randomization.",
-      "url": "https://www.statsig.com/blog/running-faster-tests-part-3"
+      "hook": "Weights cohorts by how closely they tend to follow parallel trends; in a fracking example the effect falls from 0.7% to 0.3% and the interval includes zero.",
+      "url": "https://arxiv.org/abs/2612.43723"
+    },
+    {
+      "id": "arxiv-variance-reduction-llm-evaluation-adaptive-allocation",
+      "company": "arXiv (cs.LG) — Hu, Xu, Hao & Li (Tsinghua, Alibaba)",
+      "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation",
+      "category": "llm-genai",
+      "hook": "Spends repeated runs on the noisiest benchmark items, using results from other models to guess which those are; about 20% lower error than equal allocation.",
+      "url": "https://arxiv.org/abs/2612.43785"
+    },
+    {
+      "id": "arxiv-driftsid-bench-semantic-id-codebook-drift",
+      "company": "arXiv (cs.IR) — Rishabh Misra",
+      "title": "DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation",
+      "category": "personalization-recsys",
+      "hook": "Tests generative recommenders in time order; refitting the item codes without retraining the recommender cuts accuracy by 34% to 92%.",
+      "url": "https://arxiv.org/abs/2612.42339"
+    },
+    {
+      "id": "meta-ladder-of-evidence-part-2",
+      "company": "Meta (Analytics at Meta)",
+      "title": "Ladder of evidence for effectiveness of new products - Part II",
+      "category": "experimentation-causal",
+      "hook": "A decision framework and a ranking of causal methods for when an A/B test is not possible, with a worked use case.",
+      "url": "https://medium.com/meta-analytics/ladder-of-evidence-for-effectiveness-of-new-products-part-ii-1a2e35365e72"
     },
     {
       "id": "arxiv-optimal-spend-perturbation-campaign-budget",
@@ -18,14 +66,6 @@
       "category": "experimentation-causal",
       "hook": "Sets how much to randomize ad spend by weighing the short-term cost of exploring against the estimation error it removes; tested in simulation.",
       "url": "https://arxiv.org/abs/2612.38547"
-    },
-    {
-      "id": "arxiv-how-much-lost-conditioning-number-of-events",
-      "company": "arXiv (stat.ME) — He & Yan",
-      "title": "How much is lost by conditioning on the number of events?",
-      "category": "statistical-modeling",
-      "hook": "Bounds the information lost by Fisher's exact test, McNemar's test and conditional logistic regression: at most the largest risk in the stratum.",
-      "url": "https://arxiv.org/abs/2612.40759"
     },
     {
       "id": "arxiv-any-one-robust-treatment-effect-higher-order-orthogonality",
