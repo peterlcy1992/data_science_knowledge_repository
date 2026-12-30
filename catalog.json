@@ -1,8 +1,80 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
+    {
+      "id": "arxiv-large-language-measurement-llm-text-coding",
+      "company": "arXiv (cs.CL) — Margaret J. Foster",
+      "title": "Large Language Measurement: Stability and Validity in LLM-Assisted Text Coding",
+      "category": "statistical-modeling",
+      "hook": "How consistently a model labels text helps flag labels to review, but says much less about whether a new dataset is accurate.",
+      "url": "https://arxiv.org/abs/2612.46497"
+    },
+    {
+      "id": "arxiv-end-cut-preference-trees-change-point-tests",
+      "company": "arXiv (econ.EM) — Danil Fedchenko",
+      "title": "End-cut Preference in Regression Trees and Change-Point Tests: Mechanism and Correction",
+      "category": "statistical-modeling",
+      "hook": "Trees and break tests favour splits near the edges of the sample; an additive penalty offsets it without trimming or tuning.",
+      "url": "https://arxiv.org/abs/2612.46357"
+    },
+    {
+      "id": "arxiv-counterfactual-compensation-policy-congestion-pricing",
+      "company": "arXiv (stat.ME) — Liu & Gao",
+      "title": "Counterfactual Compensation Policy",
+      "category": "experimentation-causal",
+      "hook": "Designs payments that offset a policy's unintended effects; for New York congestion pricing and Uber driver pay, the estimate averages 5.8 cents per trip.",
+      "url": "https://arxiv.org/abs/2612.45613"
+    },
+    {
+      "id": "arxiv-complementarity-program-take-up-factorial-experiments",
+      "company": "arXiv (econ.EM) — Kentaro Kawato",
+      "title": "Complementarity in Program Take-Up: Marginal Treatment Effects in 2×2 Factorial Experiments with Noncompliance",
+      "category": "experimentation-causal",
+      "hook": "When people can decline either of two offers, take-up alone can reveal whether the treatments are complements or substitutes.",
+      "url": "https://arxiv.org/abs/2612.46374"
+    },
+    {
+      "id": "arxiv-debiased-causal-effect-network-interference",
+      "company": "arXiv (stat.ME) — Sullivan, Mukherjee & Ghassami",
+      "title": "Debiased Causal Effect Estimation under Network Interference",
+      "category": "experimentation-causal",
+      "hook": "Holds back some randomization blocks to correct bias when one unit's treatment affects others in a two-sided network.",
+      "url": "https://arxiv.org/abs/2612.46823"
+    },
+    {
+      "id": "arxiv-causa-multi-agent-causal-analysis-credibility-gate",
+      "company": "arXiv (cs.AI) — Chen, Wang, Zhang, Jung et al.",
+      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+      "category": "llm-genai",
+      "hook": "A causal-analysis agent that refuses to estimate when the data cannot support it; its proceed-or-refuse call was right on 94.3% of 628 labelled datasets.",
+      "url": "https://arxiv.org/abs/2612.45560"
+    },
+    {
+      "id": "arxiv-offline-evaluation-wrong-in-context-agent",
+      "company": "arXiv (cs.LG) — Bahiskara Ananda Arryanto",
+      "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+      "category": "llm-genai",
+      "hook": "Scoring agents on fixed histories can pick the wrong one, because it never tests whether they gather useful evidence.",
+      "url": "https://arxiv.org/abs/2612.45616"
+    },
+    {
+      "id": "arxiv-llm-novelty-judges-preregistered-tests",
+      "company": "arXiv (cs.CL) — Mehri, Mehrbod, Ebadi & Gomrokchi",
+      "title": "Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges",
+      "category": "llm-genai",
+      "hook": "Adding an invented number and confidence interval raised the share of chat answers an AI judge called novel from 60% to 95%.",
+      "url": "https://arxiv.org/abs/2612.45628"
+    },
+    {
+      "id": "arxiv-aws-support-routing-over-many-agents",
+      "company": "arXiv (cs.AI) — Zhang, Nguyen & Bhargava (AWS Support data)",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "category": "llm-genai",
+      "hook": "Search, rerank, then let a small model choose among 1,200+ agents: close to a large model's routing quality at 10% of its cost.",
+      "url": "https://arxiv.org/abs/2612.45484"
+    },
     {
       "id": "arxiv-judge-agreement-decision-boundary",
       "company": "arXiv (cs.CL) — Balaji & Bruce",
@@ -10,14 +82,6 @@
       "category": "llm-genai",
       "hook": "Overall agreement between AI judges and people hides a drop on close calls: 47–51 points on MT-Bench and 12–15 on HelpSteer2.",
       "url": "https://arxiv.org/abs/2612.43286"
-    },
-    {
-      "id": "arxiv-one-more-fit-cross-validated-model-comparison",
-      "company": "arXiv (cs.LG) — Luo, Cheng, Cremers & Meng",
-      "title": "One More Fit Can Eliminate Variance Overestimation in Cross-Validated Model Comparison",
-      "category": "statistical-modeling",
-      "hook": "Adds one overlapping fit per model so that intervals for \"model A beats model B\" under cross-validation are neither too narrow nor needlessly wide.",
-      "url": "https://arxiv.org/abs/2612.43100"
     },
     {
       "id": "arxiv-faster-nested-cross-validation",
@@ -122,14 +186,6 @@
       "category": "experimentation-causal",
       "hook": "Uses free-text baseline answers, via embeddings or LLM predictions, to tighten individual treatment-effect intervals when some outcomes are missing.",
       "url": "https://arxiv.org/abs/2612.41200"
-    },
-    {
-      "id": "arxiv-testing-high-dimensional-forecasts-autoregressive-benchmarks",
-      "company": "arXiv (econ.EM) — Hasan Fallahgoul",
-      "title": "Testing High-Dimensional Forecasts against Autoregressive Benchmarks",
-      "category": "forecasting-timeseries",
-      "hook": "Standard out-of-sample tests can credit a big model for its own estimation noise when the benchmark uses lags of the target; proposes a corrected encompassing test.",
-      "url": "https://arxiv.org/abs/2612.38230"
     },
     {
       "id": "arxiv-leave-one-out-testing-by-betting",
