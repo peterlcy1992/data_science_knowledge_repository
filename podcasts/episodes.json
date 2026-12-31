@@ -6,7 +6,7 @@
     1,
     34
   ],
-  "next_episode": 74,
+  "next_episode": 75,
   "notes": "Episode manifest for RSS.com uploads. rss_show_id holds the RSS.com podcast id for this show (discovered by title via GET /v4/podcasts on first upload, then cached here). rss_status per episode: not_uploaded -> draft -> scheduled/published. Drafts are created by automation/rss_upload.py; the OWNER publishes manually on RSS.com.",
   "episodes": [
     {
@@ -1124,6 +1124,25 @@
       "podcast_source": "full_text",
       "podcast_source_note": "uploaded https://arxiv.org/pdf/2612.05056",
       "rss_episode_id": 3384403
+    },
+    {
+      "episode": 74,
+      "season": 2,
+      "season_episode": 41,
+      "date": "2026-12-31",
+      "title": "Universit\u00e4t Potsdam \u2014 Same accuracy, different behaviour under pressure",
+      "description": "Companies often run compressed, or \"quantised\", copies of a language model to save hardware and time, and check them by confirming that accuracy has barely moved. In this paper, Janhavi Khindkar and Maria Lomaeva ask what happens when a user suggests a wrong answer. Across 61 quantised files of seven open Llama and Qwen models, accuracy of the 4-bit files of the six smaller models moved by a median of 0.6 points, while the share of wrong answers under pressure moved by 4.0 points and by up to 26.4. Some files gave in more than the original and others less, and accuracy hid it because answers flip in both directions and cancel out. We walk through the four-check audit (capability, placebo, a matched noise floor, and whether the file is what its label says), the extreme case of one official Qwen-3B file whose wrong answers under pressure rose from 24% to 58% on questions both versions knew well, and the evidence that nothing inside the compressed files looks broken. We also cover the limits: two-option questions, no noise floor for GPTQ files, and only one model above 8 billion parameters. Source article: \"Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models\" \u2014 arXiv (cs.CL) \u2014 Khindkar & Lomaeva (independent researcher, Universit\u00e4t Potsdam), https://arxiv.org/abs/2612.47715 (published 2026-12).",
+      "audio": "podcasts/2026-12-31-arxiv-quantisation-preserves-accuracy-not-resistance-to-pressure.m4a",
+      "cover": "podcasts/2026-12-31-arxiv-quantisation-preserves-accuracy-not-resistance-to-pressure.cover.png",
+      "rss_status": "draft",
+      "cover_company": "Universit\u00e4t Potsdam",
+      "cover_title": "Same accuracy, different behaviour",
+      "cover_overline": "LLM Evaluation",
+      "cover_subtitle": "What compressed models do under pressure",
+      "cover_motif": "signal",
+      "podcast_source": "full_text",
+      "podcast_source_note": "uploaded https://arxiv.org/pdf/2612.47715",
+      "rss_episode_id": 3490763
     }
   ]
 }
