@@ -1,8 +1,80 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "note": "Lightweight backlog of articles discovered (primarily from the Snacks Weekly on Data Science podcast's episodes) but not yet written up as full deep-dive entries. The daily refresh Routine upgrades stubs to full entries over time: it deep-summarises the top items here, writes them into articles/ + index.json, and removes them from this file. Episode enumeration is best-effort via web search because the podcast's full feed/list is egress-blocked in this environment (~45 of 101 episodes recovered so far). URLs are the underlying company article where known; null means the deepening step should locate it.",
   "stubs": [
+    {
+      "id": "arxiv-holiday-phases-transformer-multi-store-sales",
+      "company": "arXiv (cs.LG) — Zhou, Wu, Li & Zhang",
+      "title": "From Calendar Dates to Holiday Phases: A Transformer With Hierarchical Event Memory for Multi-Store Sales Forecasting",
+      "category": "forecasting-timeseries",
+      "hook": "Sales forecasts for 3,971 Chinese stores that line up moving holidays by phase instead of calendar date.",
+      "url": "https://arxiv.org/abs/2612.50841"
+    },
+    {
+      "id": "arxiv-accurate-imputations-biased-estimates",
+      "company": "arXiv (cs.LG) — Seo, Kim et al. (CAMH, Hanyang University)",
+      "title": "Accurate imputations can yield biased statistical estimates",
+      "category": "statistical-modeling",
+      "hook": "The method that fills in missing values most accurately is not necessarily the one that best preserves the estimates you care about.",
+      "url": "https://arxiv.org/abs/2612.50444"
+    },
+    {
+      "id": "arxiv-heterogeneous-dynamics-staggered-without-parallel-trends",
+      "company": "arXiv (econ.EM) — Xun Tang (Rice University)",
+      "title": "Heterogeneous Dynamics and Treatment Effects in Staggered Designs without Parallel Trends",
+      "category": "experimentation-causal",
+      "hook": "Staggered rollouts when units choose their timing based on how their outcomes evolve: effects from short panels without parallel trends.",
+      "url": "https://arxiv.org/abs/2612.49313"
+    },
+    {
+      "id": "arxiv-adaptive-design-neyman-riesz-regression",
+      "company": "arXiv (stat.ML) — Masahiro Kato (University of Tokyo)",
+      "title": "Adaptive Experimental Design for Efficient Treatment Effect Estimation with Automatic Neyman Error Minimization and Covariate Balancing via Riesz Regression",
+      "category": "experimentation-causal",
+      "hook": "Adjusts treatment probabilities during an experiment while keeping covariates balanced, so that errors in the variance estimates matter less.",
+      "url": "https://arxiv.org/abs/2612.50778"
+    },
+    {
+      "id": "arxiv-value-of-feedback-measuring-model-regressions",
+      "company": "arXiv (stat.ML) — Tsinghua University and BAAI authors",
+      "title": "The Value of Feedback in Measuring Model Regressions",
+      "category": "statistical-modeling",
+      "hook": "How many calls it takes to measure where a new model got worse, and what one round of adaptive sampling saves.",
+      "url": "https://arxiv.org/abs/2612.49212"
+    },
+    {
+      "id": "arxiv-cats-cost-aware-time-series-selector",
+      "company": "arXiv (cs.LG) — Benziane & Schepler (independent researchers)",
+      "title": "Balancing Accuracy and Efficiency in Time Series Foundation Model Selection",
+      "category": "forecasting-timeseries",
+      "hook": "Picks which pretrained forecasters to run from features of the series, before running any of them.",
+      "url": "https://arxiv.org/abs/2612.50098"
+    },
+    {
+      "id": "arxiv-top-10-checks-miss-retriever-upgrades",
+      "company": "arXiv (cs.IR) — Rehman & Yeh (Georgia State University)",
+      "title": "What Top-10 Checks Miss: Calibrating Retriever Upgrades Across Context Budgets",
+      "category": "search-ranking",
+      "hook": "A retriever upgrade can win on average and still push needed evidence out of reach for apps with a small context budget.",
+      "url": "https://arxiv.org/abs/2612.49490"
+    },
+    {
+      "id": "arxiv-auditing-human-ai-agreement-ecommerce",
+      "company": "arXiv (cs.IR) — Chang Xu & Eunsun Kim",
+      "title": "Auditing Human-AI Agreement in E-Commerce Evaluation",
+      "category": "llm-genai",
+      "hook": "Adding a model to a human rating panel can leave pooled kappa unchanged even when the model agrees with people more, or less, than they agree with each other.",
+      "url": "https://arxiv.org/abs/2612.50085"
+    },
+    {
+      "id": "arxiv-marketing-claims-position-bias-llm-recommendations",
+      "company": "arXiv (cs.IR) — Xi Chu (Trine University)",
+      "title": "From Brand Preference to Position Bias: How Marketing Claims Reshape LLM Product Recommendations",
+      "category": "llm-genai",
+      "hook": "A new brand that won LLM recommendations after adding a claim lost 19 of 44 of those wins when the product order was swapped.",
+      "url": "https://arxiv.org/abs/2612.49494"
+    },
     {
       "id": "arxiv-variance-ranking-reversals-grouped-cross-validation",
       "company": "arXiv (stat.ML) — Di Wu",
@@ -154,22 +226,6 @@
       "category": "llm-genai",
       "hook": "Overall agreement between AI judges and people hides a drop on close calls: 47–51 points on MT-Bench and 12–15 on HelpSteer2.",
       "url": "https://arxiv.org/abs/2612.43286"
-    },
-    {
-      "id": "arxiv-faster-nested-cross-validation",
-      "company": "arXiv (stat.ML) — Schuler & Hines",
-      "title": "Faster Nested Cross-Validation",
-      "category": "statistical-modeling",
-      "hook": "Reusing the same folds for the inner and outer loops halves the number of model fits, with a usually small statistical cost.",
-      "url": "https://arxiv.org/abs/2612.41602"
-    },
-    {
-      "id": "arxiv-credible-att-staggered-did",
-      "company": "arXiv (econ.EM) — Parush Arora",
-      "title": "A Credible ATT for Staggered Difference-in-Differences",
-      "category": "experimentation-causal",
-      "hook": "Weights cohorts by how closely they tend to follow parallel trends; in a fracking example the effect falls from 0.7% to 0.3% and the interval includes zero.",
-      "url": "https://arxiv.org/abs/2612.43723"
     },
     {
       "id": "arxiv-variance-reduction-llm-evaluation-adaptive-allocation",

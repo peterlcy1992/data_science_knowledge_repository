@@ -6,7 +6,7 @@
     1,
     34
   ],
-  "next_episode": 75,
+  "next_episode": 76,
   "notes": "Episode manifest for RSS.com uploads. rss_show_id holds the RSS.com podcast id for this show (discovered by title via GET /v4/podcasts on first upload, then cached here). rss_status per episode: not_uploaded -> draft -> scheduled/published. Drafts are created by automation/rss_upload.py; the OWNER publishes manually on RSS.com.",
   "episodes": [
     {
@@ -1143,6 +1143,25 @@
       "podcast_source": "full_text",
       "podcast_source_note": "uploaded https://arxiv.org/pdf/2612.47715",
       "rss_episode_id": 3490763
+    },
+    {
+      "episode": 75,
+      "season": 2,
+      "season_episode": 42,
+      "date": "2027-01-01",
+      "title": "HKUST \u2014 When interleaving beats an A/B test, and when it misleads",
+      "description": "Users click or buy only a small fraction of what they are shown, so an A/B test of two recommendation algorithms can need a lot of traffic. Interleaving puts items from both algorithms into one list and lets each user compare them, but the mixed list can also point to the wrong winner. In this paper, Weitao Cheng, Ningyuan Chen, Pin Gao and Nian Si work out, under two standard models of choice, which mix keeps the same direction as the A/B test and which has the most power. For demand, such as clicks or bookings, they recommend showing only the items on which the algorithms differ. For rewards that vary by item, such as price, they recommend showing every item from both. We walk through an example where the wrong design cannot tell a gain from a loss, why pooling different kinds of users can make interleaving weaker than an A/B test, and how weighting user groups repairs that. In simulations built on Expedia hotel searches, an A/B test with 40,000 searches detected a real booking gain about 20% of the time, against 99% for interleaving with estimated weights. We also cover the limits: simulated choices, no live experiment, and guarantees that depend on the choice model. Source article: \"Designing Interleaving Experiments for Online Platforms\" \u2014 arXiv (stat.ME) \u2014 Cheng, Chen, Gao & Si (HKUST, University of Toronto, CUHK Shenzhen), https://arxiv.org/abs/2612.49622 (published 2026-12).",
+      "audio": "podcasts/2027-01-01-arxiv-designing-interleaving-experiments-online-platforms.m4a",
+      "cover": "podcasts/2027-01-01-arxiv-designing-interleaving-experiments-online-platforms.cover.png",
+      "rss_status": "draft",
+      "cover_company": "HKUST",
+      "cover_title": "Interleaving vs A/B tests",
+      "cover_overline": "Experimentation",
+      "cover_subtitle": "Which mix of items is safe to trust",
+      "cover_motif": "signal",
+      "podcast_source": "full_text",
+      "podcast_source_note": "uploaded https://arxiv.org/pdf/2612.49622",
+      "rss_episode_id": 3493258
     }
   ]
 }

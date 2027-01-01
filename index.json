@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "categories": [
     "personalization-recsys",
     "llm-genai",
@@ -15,6 +15,190 @@
     "product-analytics"
   ],
   "articles": [
+    {
+      "id": "arxiv-designing-interleaving-experiments-online-platforms",
+      "title": "Designing Interleaving Experiments for Online Platforms",
+      "source": "arXiv (stat.ME) — Cheng, Chen, Gao & Si (HKUST, University of Toronto, CUHK Shenzhen)",
+      "url": "https://arxiv.org/abs/2612.49622",
+      "published": "2026-12",
+      "added": "2027-01-01",
+      "category": "experimentation-causal",
+      "tags": [
+        "interleaving",
+        "ab-testing",
+        "experimental-design",
+        "recommender-evaluation",
+        "choice-models",
+        "statistical-power",
+        "heterogeneous-users",
+        "expedia"
+      ],
+      "novelty": 4,
+      "file": "articles/2027-01-01-arxiv-designing-interleaving-experiments-online-platforms.md",
+      "deep_dived_on": "2027-01-01",
+      "sourced_via": "full-text fetch"
+    },
+    {
+      "id": "arxiv-power-limits-two-aggregate-scores-llm-evaluation",
+      "title": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+      "source": "arXiv (cs.AI) — Zhang, Wu & Meng (The Chinese University of Hong Kong)",
+      "url": "https://arxiv.org/abs/2612.50984",
+      "published": "2026-12",
+      "added": "2027-01-01",
+      "category": "llm-genai",
+      "tags": [
+        "llm-evaluation",
+        "paired-comparison",
+        "mcnemar-test",
+        "statistical-power",
+        "benchmark-subsets",
+        "swe-bench",
+        "leaderboards",
+        "reporting-standards"
+      ],
+      "novelty": 4,
+      "file": "articles/2027-01-01-arxiv-power-limits-two-aggregate-scores-llm-evaluation.md",
+      "deep_dived_on": null,
+      "sourced_via": "full-text fetch"
+    },
+    {
+      "id": "arxiv-verifying-the-verifiers-audit-15-agent-benchmarks",
+      "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+      "source": "arXiv (cs.AI) — Song, Qian, Sun, Shi & Yang (Gradient Network, Lehigh University)",
+      "url": "https://arxiv.org/abs/2612.50941",
+      "published": "2026-12",
+      "added": "2027-01-01",
+      "category": "llm-genai",
+      "tags": [
+        "agent-benchmarks",
+        "measurement-error",
+        "label-quality",
+        "llm-as-auditor",
+        "robustness-checks",
+        "statistical-power",
+        "leaderboards",
+        "swe-bench"
+      ],
+      "novelty": 4,
+      "file": "articles/2027-01-01-arxiv-verifying-the-verifiers-audit-15-agent-benchmarks.md",
+      "deep_dived_on": null,
+      "sourced_via": "full-text fetch"
+    },
+    {
+      "id": "arxiv-distill-then-backtest-time-series-foundation-models",
+      "title": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen",
+      "source": "arXiv (cs.LG) — Zhiyan Wang & Xinyi Xu (independent researchers)",
+      "url": "https://arxiv.org/abs/2612.50264",
+      "published": "2026-12",
+      "added": "2027-01-01",
+      "category": "forecasting-timeseries",
+      "tags": [
+        "time-series-foundation-models",
+        "backtesting",
+        "data-contamination",
+        "distillation",
+        "control-variates",
+        "forecast-evaluation",
+        "preregistration",
+        "model-selection"
+      ],
+      "novelty": 4,
+      "file": "articles/2027-01-01-arxiv-distill-then-backtest-time-series-foundation-models.md",
+      "deep_dived_on": null,
+      "sourced_via": "full-text fetch"
+    },
+    {
+      "id": "arxiv-offset-proportionality-poisson-household-composition",
+      "title": "Testing the Proportionality Assumption of an Offset When Exposure Is a Number of Persons: Poisson Regression Controlling for Age and Sex Composition",
+      "source": "arXiv (stat.ME) — Song & Hong (Korea University)",
+      "url": "https://arxiv.org/abs/2612.49718",
+      "published": "2026-12",
+      "added": "2027-01-01",
+      "category": "statistical-modeling",
+      "tags": [
+        "poisson-regression",
+        "offset",
+        "count-data",
+        "exposure",
+        "rates",
+        "composition-effects",
+        "type-i-error",
+        "health-data"
+      ],
+      "novelty": 3,
+      "file": "articles/2027-01-01-arxiv-offset-proportionality-poisson-household-composition.md",
+      "deep_dived_on": null,
+      "sourced_via": "full-text fetch"
+    },
+    {
+      "id": "arxiv-regression-vs-leave-one-out-adjustment-paired-experiments",
+      "title": "On regression and leave-one-out adjustment in paired experiments",
+      "source": "arXiv (stat.ME) — Chen & Feng (Mississippi State University, Fudan University)",
+      "url": "https://arxiv.org/abs/2612.50458",
+      "published": "2026-12",
+      "added": "2027-01-01",
+      "category": "experimentation-causal",
+      "tags": [
+        "matched-pairs",
+        "regression-adjustment",
+        "leverage",
+        "bias-variance",
+        "design-based-inference",
+        "covariate-adjustment",
+        "geo-experiments",
+        "confidence-intervals"
+      ],
+      "novelty": 3,
+      "file": "articles/2027-01-01-arxiv-regression-vs-leave-one-out-adjustment-paired-experiments.md",
+      "deep_dived_on": null,
+      "sourced_via": "full-text fetch"
+    },
+    {
+      "id": "arxiv-credible-att-staggered-difference-in-differences",
+      "title": "A Credible ATT for Staggered Difference-in-Differences",
+      "source": "arXiv (econ.EM) — Parush Arora (Ashoka University)",
+      "url": "https://arxiv.org/abs/2612.43723",
+      "published": "2026-12",
+      "added": "2027-01-01",
+      "category": "experimentation-causal",
+      "tags": [
+        "difference-in-differences",
+        "staggered-adoption",
+        "parallel-trends",
+        "bayesian-hierarchical",
+        "pre-trends",
+        "event-study",
+        "weighting",
+        "sensitivity-analysis"
+      ],
+      "novelty": 4,
+      "file": "articles/2027-01-01-arxiv-credible-att-staggered-difference-in-differences.md",
+      "deep_dived_on": null,
+      "sourced_via": "full-text fetch"
+    },
+    {
+      "id": "arxiv-faster-nested-cross-validation-steiner",
+      "title": "Faster Nested Cross-Validation",
+      "source": "arXiv (stat.ML) — Schuler & Hines (UC Berkeley, Columbia University)",
+      "url": "https://arxiv.org/abs/2612.41602",
+      "published": "2026-12",
+      "added": "2027-01-01",
+      "category": "statistical-modeling",
+      "tags": [
+        "nested-cross-validation",
+        "cross-fitting",
+        "double-machine-learning",
+        "hyperparameter-tuning",
+        "computational-efficiency",
+        "combinatorial-design",
+        "model-evaluation",
+        "scikit-learn"
+      ],
+      "novelty": 3,
+      "file": "articles/2027-01-01-arxiv-faster-nested-cross-validation-steiner.md",
+      "deep_dived_on": null,
+      "sourced_via": "full-text fetch"
+    },
     {
       "id": "arxiv-quantisation-preserves-accuracy-not-resistance-to-pressure",
       "title": "Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",
